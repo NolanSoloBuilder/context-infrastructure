@@ -1,0 +1,38 @@
+{
+  "window_start": "2026-12-03T09:00:00+08:00",
+  "window_end": "2026-12-04T09:00:00+08:00",
+  "message_count": 23,
+  "complete_api_window": true,
+  "candidate_count": 17,
+  "reviewed": [
+    {
+      "message_id": "om_x100b7e22bfa180a4c484e9291b076f6",
+      "kind": "回答",
+      "source_time": "2026-12-03 21:29+08:00",
+      "sync_create_time": "1796304663023",
+      "sync_update_time": "1796304663023",
+      "content_sha256": "7258d130935865b0f44ea271a6a730f16a7bda293022616261eb5d857e935806",
+      "summary": "12月3日21:29，作者在答复中把沪深300或中证A500列为偏稳健的长期观察方向，并把创业板指列为弹性方向。答复没有给出相应的当前买点。"
+    },
+    {
+      "message_id": "om_x100b7e213c6dbcacb0bce62f490f83d",
+      "kind": "回答",
+      "source_time": "2026-12-03 19:44+08:00",
+      "sync_create_time": "1796298538273",
+      "sync_update_time": "1796298538273",
+      "content_sha256": "beebe5763d463f9c46d073b6f78452134e53c32e983c9131978e64e8f433cf08",
+      "summary": "12月3日19:44，作者认为反弹高度难以判断，把60日线用于创业板指和科创50的趋势观察。"
+    },
+    {
+      "message_id": "om_x100b7e22a76c6c80b3aada621fb969a",
+      "kind": "回答",
+      "source_time": "2026-12-03 21:27+08:00",
+      "sync_create_time": "1796304538388",
+      "sync_update_time": "1796304538388",
+      "content_sha256": "d86d625c5eb746b7248d6c535d57f0c8bff9febcf397f5a06cc99d33a94fdbff",
+      "summary": "12月3日21:27，作者提醒红利过去阶段含估值抬升，未来收益需要重新检验。他提及按各指数处于低位的情况分别考虑红利和创业板，未披露实际仓位比例。"
+    }
+  ],
+  "provenance": "群同步作者观点",
+  "coverage_warning": "索引答复和重复引用未单列；知识星球原始全文与完整仓位未核实。"
+}

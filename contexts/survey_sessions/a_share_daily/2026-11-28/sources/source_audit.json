@@ -1,0 +1,64 @@
+{
+  "issue": "3024",
+  "published_at": "2026-11-27T21:43:00+08:00",
+  "source_url": "https://www.sina.cn/news/detail/5369982232036228.html",
+  "author_listing": "https://www.sina.cn/media/5546795997",
+  "author_detail_body_verified": true,
+  "body_archive_sha256": "c768721b6dd2c5c2367241feaf9c44a90fb10c4d5bc41f2d03c6dba3a0c8fad3",
+  "overall_star": 5.0,
+  "star_display": "5.0星",
+  "previous_issue": "3023",
+  "previous_star": 5.23,
+  "previous_star_precision": "5.23星上下",
+  "source_image_url": "https://wx2.sinaimg.cn/large/0063nN1zly1ijh31scvmzj30h41bstww.jpg",
+  "image_asof": "2026-11-27",
+  "image_sha256": "3d63481c4e72970ca2d31e3c276980a9c0fa7227c6833c432233cd86eb2419ea",
+  "classes": {
+    "低估": 23,
+    "正常": 28,
+    "高估": 0
+  },
+  "classification_change": [
+    {
+      "name": "中证价值",
+      "previous": "低估",
+      "current": "正常"
+    },
+    {
+      "name": "MSCI A50",
+      "previous": "低估",
+      "current": "正常"
+    },
+    {
+      "name": "中证A100",
+      "previous": "低估",
+      "current": "正常"
+    },
+    {
+      "name": "上证指数",
+      "previous": "低估",
+      "current": "正常"
+    },
+    {
+      "name": "500低波动",
+      "previous": "低估",
+      "current": "正常"
+    },
+    {
+      "name": "创业板",
+      "previous": "低估",
+      "current": "正常"
+    }
+  ],
+  "coverage_change": [
+    "新增创业板50，列于低估区，代码399673"
+  ],
+  "additional_figures": [
+    {
+      "file": "lsd_3024_fig2.jpg",
+      "asof": "2026-11-26",
+      "kind": "港股指数专题，独立港股星级5.09",
+      "not_in_main_table": true
+    }
+  ]
+}

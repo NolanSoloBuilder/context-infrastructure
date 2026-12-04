@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-27T09:10:35.676859+08:00",
+  "checked_at": "2026-12-04T09:04:03.712170+08:00",
   "articles": [
     {
       "issue": "3001",
@@ -133,6 +133,51 @@
       "scope": "11月26日作者同步正文与常规原图50项，28低估22正常，11月25日红利专题单列",
       "status": "read",
       "reported_in": "2026-11-27/report.html"
+    },
+    {
+      "issue": "3024",
+      "url": "https://www.sina.cn/news/detail/5369982232036228.html",
+      "content_sha256": "c768721b6dd2c5c2367241feaf9c44a90fb10c4d5bc41f2d03c6dba3a0c8fad3",
+      "image_sha256": "3d63481c4e72970ca2d31e3c276980a9c0fa7227c6833c432233cd86eb2419ea",
+      "scope": "11月27日作者同步正文与常规原图51项，23低估28正常，11月26日港股专题单列",
+      "status": "read",
+      "reported_in": "2026-11-28/report.html"
+    },
+    {
+      "issue": "3025",
+      "url": "https://www.sina.cn/news/detail/5371072347898242.html",
+      "content_sha256": "3a1d4dd676d0872c0e109bf6628d96cfc2206e85b13fab090e1b68c822a9ae52",
+      "image_sha256": "41998696e44de16a61be0e4feb0a007a97a5400e967d9a1b45bb6e91e2836090",
+      "scope": "作者正文与同日常规估值原图51项，20低估31正常",
+      "status": "read",
+      "reported_in": "2026-12-01/report.html"
+    },
+    {
+      "issue": "3026",
+      "url": "https://www.sina.cn/news/detail/5371432712538362.html",
+      "content_sha256": "17fca3020f73e1af4d44d22cce82ac8e55c459bb7824e6487e7b96a8c81ae034",
+      "image_sha256": "e23884ffb0ada1a60d663360cbf4688675e45d5d3ffd6e79acd2a178ea2c4af9",
+      "scope": "作者正文与同日常规估值原图51项，养老专题和账户图单列",
+      "status": "read",
+      "reported_in": "2026-12-02/report.html"
+    },
+    {
+      "issue": "3027",
+      "url": "https://www.sina.cn/news/detail/5371797274362846.html",
+      "content_sha256": "02a3cc4a3bc9a9e0e9a36c3879fb8ad2ef49ae3b48ba42d51ba7264ef53f92e4",
+      "image_sha256": "246ebf1f2280ea5176f68ead1358a89b3a244f013b5625d231680a32ad5317b5",
+      "scope": "作者正文与同日常规估值原图51项",
+      "status": "read",
+      "reported_in": "2026-12-03/report.html"
+    },
+    {
+      "issue": "3028",
+      "url": "https://www.sina.cn/news/detail/5372160404881779.html",
+      "content_sha256": "4296c38265c408900be0faaab6d6ddab4c8b44c6fbbf202a93a2984b5e70df23",
+      "image_sha256": "fe9299997ab286511dbb76f953a27ef676ec4371aa5a2c0675c82f03feeffa11",
+      "scope": "作者正文与同日常规估值原图51项",
+      "status": "read",
+      "reported_in": "2026-12-04/report.html"
     }
   ],
   "valuation_images": {
@@ -144,14 +189,19 @@
     "2026-11-23": "2026-11-24/sources/3020_valuation.jpg",
     "2026-11-24": "2026-11-25/sources/3021_fig1.jpg",
     "2026-11-25": "2026-11-26/sources/lsd_3022_valuation.png",
-    "2026-11-26": "2026-11-27/sources/lsd_3023_regular.jpg"
+    "2026-11-26": "2026-11-27/sources/lsd_3023_regular.jpg",
+    "2026-11-27": "2026-11-28/sources/lsd_3024_regular.jpg",
+    "2026-11-30": "2026-12-01/sources/lsd_3025_regular.jpg",
+    "2026-12-01": "2026-12-02/sources/lsd_3026_regular.jpg",
+    "2026-12-02": "2026-12-03/sources/lsd_3027_regular.jpg",
+    "2026-12-03": "2026-12-04/sources/lsd_3028_regular.jpg"
   },
   "scope_note": "逐日核验本人公开同步正文及常规原图，不声称账号全部历史覆盖",
   "feishu": {
     "profile": "nandong-feishu",
     "chat_id": "oc_694dac14c6045bae8f0167003c127188",
-    "last_successful_read_at": "2026-11-27T09:10:35.676859+08:00",
-    "morning_window_end": "2026-11-27T09:00:00+08:00",
+    "last_successful_read_at": "2026-12-04T09:04:03.712170+08:00",
+    "morning_window_end": "2026-12-04T09:00:00+08:00",
     "supplement_window_end": "2026-10-28T12:02:47+08:00",
     "reported_message_ids": [
       "om_x100b613c046df4a8df6c78de2f1fe65",
@@ -242,10 +292,31 @@
       "om_x100b7f5255d33ca4c4a0d9917770636",
       "om_x100b7fb6a1f414accf583df001a20e4",
       "om_x100b7fb78fed44a4cf362164fe3a85c",
-      "om_x100b7fb08ed298a0b0f7c3e5c5192b2"
+      "om_x100b7fb08ed298a0b0f7c3e5c5192b2",
+      "om_x100b7f96236c28a8cf1b0c87284eae9",
+      "om_x100b7fa11bd0d0b0c48bf2d4ab82342",
+      "om_x100b7fa03aeae0a0cfbc0b89a1803df",
+      "om_x100b7f9f085388a0df0251f8cce6e93",
+      "om_x100b7f9924d640a0cd1b5355a1c8ad6",
+      "om_x100b7ff5dcd01cacce8612f23f63c31",
+      "om_x100b7f8e575318a4cf55d1ae5890bde",
+      "om_x100b7ff7d96d2ca4ce8e1bacb70d552",
+      "om_x100b7fe3c5ed28b4c13d8f57a409083",
+      "om_x100b7fe1657748a0ce98a8be025a1c7",
+      "om_x100b7fe7b6d154a4ce9554b123cb227",
+      "om_x100b7fe656ef80acb09df369d8714c2",
+      "om_x100b7fdd6851c0a4c061a970b31e3ef",
+      "om_x100b7fd816e94ca0b3725194e5e7c68",
+      "om_x100b7fdccf77dca0b0b11a6e85b455b",
+      "om_x100b7fdc826d44a8cea1826cb038139",
+      "om_x100b7e342cef08b4c30bb5b485e7eef",
+      "om_x100b7e345067eca0c0ff6d1235a2161",
+      "om_x100b7e22bfa180a4c484e9291b076f6",
+      "om_x100b7e213c6dbcacb0bce62f490f83d",
+      "om_x100b7e22a76c6c80b3aada621fb969a"
     ],
-    "report": "2026-11-27/report.html",
-    "evidence": "2026-11-27/sources/feishu_author_digest.json",
+    "report": "2026-12-04/report.html",
+    "evidence": "2026-12-04/sources/feishu_author_digest.json",
     "coverage_warning": "机器人曾有故障，非原星球完整记录",
     "reported_content_hashes": [
       "2ab98d5eded07f2e8e5ddc7d3d020c6b899c04f31984375917fedd1b8f2e8522",
@@ -297,7 +368,28 @@
       "118a868df1bbe4c82ef0b27e48820295fe6fb5cb35bb3ebd220c62166e4a4b90",
       "a2feb5c7c1ff000fb72f98a700ba95f5c7b36cf9c2a660def6a925ce2ee0c315",
       "f81ed0a4cf16767c78846819139787e1ca4e6513a4e43af69ded9b5212ac04f7",
-      "b937cb23b9e95c1e594767557142dac7d207654dfd71d6b894925aee33a23322"
+      "b937cb23b9e95c1e594767557142dac7d207654dfd71d6b894925aee33a23322",
+      "76df095870f14cfa57cde7285bcabb196dc0d6aa7c6c18fbfaae315bb3150af7",
+      "d18abcaa3147689194def0c134023ff7267331be26e63dcdd42e71b598c48fb9",
+      "9c1463386f1aed40762d02e6f4a2562f312bf100785889b6fd1a9d67fb07ae95",
+      "fbd460862ef1c257f81e924408d0d6692bcb57ac88cd3575a1fea5e18e59e11a",
+      "6db17ac68c6488b620326cab5e2bbe19f55cb3755a33e53423d087ec6fa3a77f",
+      "1d3d30c556485ed596fde7f6da0cfc124b16359f8ada9ed3e1f32209605d2c08",
+      "75ba5169cdf7311ef02a6da5013c37a11da8e430acecafaae7043b67540425dd",
+      "e64207ea074018025368df563c497475107e2f9e5fa780810d4b000305cb0cb5",
+      "ed4e76b9608dd60cf55a7728824851730fef33c8d4e071e71db7284f1f904758",
+      "8ca3f86be625dd59e96b2c78dd42469b0e338d399ed6620ec72c3f3d59360f9d",
+      "68ae7b91bef5e87b1251c0709ec241139a84536b54a93dd31af4a49da033ee85",
+      "f3010d78e6ff950311e0ba5a2fa78fd65c6924c097fbdf3f5dff241db91f911f",
+      "24887d5d5ba5118637b9e2dd3deebe02d0dee8aa3dcd20cd5ab019145e5f10c2",
+      "48e5375907d1daffb4d42e6a7f6a8003cdd4eb8d588274ca266612bb2f7d73ab",
+      "8915da1b30e60cf4e97a775d14fab5f5ac7d5234904e393393fe4ccd7652585b",
+      "6675a2317ea78b850ae6a9a40995dcdb34e67e5886dc4d15523ea3e226baa6ad",
+      "b965411e2b2a4b9e8dad1fb068e1aeb2052bc4fa9ace707709e8c7f6c11f98e7",
+      "ef766b83793ece80a77b0595f1df5ee527d37c8bd0c0dafa513e1b9e780bfd78",
+      "7258d130935865b0f44ea271a6a730f16a7bda293022616261eb5d857e935806",
+      "beebe5763d463f9c46d073b6f78452134e53c32e983c9131978e64e8f433cf08",
+      "d86d625c5eb746b7248d6c535d57f0c8bff9febcf397f5a06cc99d33a94fdbff"
     ]
   },
   "etf_world": {
@@ -306,10 +398,10 @@
     "reason": "用户要求停止相关订阅并移除日报内容"
   },
   "latest_author_list_check": {
-    "checked_on": "2026-11-27",
-    "latest_visible_issue": "3023",
+    "checked_on": "2026-12-04",
+    "latest_visible_issue": "3028",
     "new_issue_verified": true,
     "working_url": "https://www.sina.cn/media/5546795997",
-    "effective_asof": "2026-11-26"
+    "effective_asof": "2026-12-03"
   }
 }

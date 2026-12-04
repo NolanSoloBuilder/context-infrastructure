@@ -1,17 +1,17 @@
 {
-  "recorded_on": "2026-11-27",
-  "source_asof": "2026-11-26",
+  "recorded_on": "2026-12-04",
+  "source_asof": "2026-12-03",
   "provider": "银行螺丝钉",
-  "verified_star": 5.23,
+  "verified_star": 4.9,
   "watch_threshold": 5.0,
-  "stage": "at_or_above_watch_threshold",
-  "evidence": "https://www.sina.cn/news/detail/5369612729324321.html",
-  "interpretation": "第3023期确认仍高于5星约0.23，同一阶段。沪深300微涨但近20日继续承压，先确认资金期限。",
+  "stage": "below_watch_threshold",
+  "evidence": "https://www.sina.cn/news/detail/5372160404881779.html",
+  "interpretation": "整体仍为4.9星，距5星评估线0.1星，阶段未变。保持空仓，跟踪510300溢折价及科创50能否重新收复MA60。",
   "notification_rule": "首次达到/跨过5星、退出后重新达到或作者修正时突出提示；同日重跑和阶段不变不重复称新触发",
-  "previous_verified_star": 5.2,
-  "verified_star_display": "5.23星上下",
-  "star_precision": "第3023期正文为5.23星上下，第3022期正文只到一位小数",
-  "gap_to_threshold": 0.0,
+  "previous_verified_star": 4.9,
+  "verified_star_display": "4.9星",
+  "star_precision": "第3028期作者正文为4.9星",
+  "gap_to_threshold": 0.1,
   "last_alerted_asof": "2026-11-16",
-  "above_threshold": 0.23
+  "above_threshold": 0
 }

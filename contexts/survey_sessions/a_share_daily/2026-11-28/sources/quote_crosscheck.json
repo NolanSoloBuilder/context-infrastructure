@@ -1,0 +1,180 @@
+{
+  "asof": "2026-11-27",
+  "tencent_spot": [
+    {
+      "symbol": "sh000001",
+      "timestamp": "20261127161427",
+      "close": 3606.49,
+      "prior_close": 3476.88,
+      "provider_change_pct": 3.73,
+      "calculated_change_pct": 3.727767423667183
+    },
+    {
+      "symbol": "sh000016",
+      "timestamp": "20261127161427",
+      "close": 2834.68,
+      "prior_close": 2753.71,
+      "provider_change_pct": 2.94,
+      "calculated_change_pct": 2.9403967738069747
+    },
+    {
+      "symbol": "sh000300",
+      "timestamp": "20261127161409",
+      "close": 4063.06,
+      "prior_close": 3900.55,
+      "provider_change_pct": 4.17,
+      "calculated_change_pct": 4.1663355167860905
+    },
+    {
+      "symbol": "sh000688",
+      "timestamp": "20261127161409",
+      "close": 1346.25,
+      "prior_close": 1169.99,
+      "provider_change_pct": 15.07,
+      "calculated_change_pct": 15.065086026376285
+    },
+    {
+      "symbol": "sh510050",
+      "timestamp": "20261127161500",
+      "close": 2.962,
+      "prior_close": 2.864,
+      "provider_change_pct": 3.42,
+      "calculated_change_pct": 3.421787709497215
+    },
+    {
+      "symbol": "sh510300",
+      "timestamp": "20261127161500",
+      "close": 4.162,
+      "prior_close": 3.959,
+      "provider_change_pct": 5.13,
+      "calculated_change_pct": 5.127557464006061
+    },
+    {
+      "symbol": "sh588000",
+      "timestamp": "20261127161454",
+      "close": 1.447,
+      "prior_close": 1.233,
+      "provider_change_pct": 17.36,
+      "calculated_change_pct": 17.356042173560414
+    }
+  ],
+  "etfs": [
+    {
+      "code": "510050",
+      "close": 2.962,
+      "daily_pct": 3.42,
+      "jrj_url": "https://summary.jrj.com.cn/stock/sh/510050",
+      "jrj_timestamp": "2026-11-27T15:00:00+08:00",
+      "fund_nav": 2.9563,
+      "prior_fund_nav": 2.871,
+      "nav_change_pct": 2.97,
+      "market_minus_nav_pct": 0.19281,
+      "eastmoney_nav_url": "https://fund.eastmoney.com/ETFN_zrljjz.html"
+    },
+    {
+      "code": "510300",
+      "close": 4.162,
+      "daily_pct": 5.13,
+      "jrj_url": "https://summary.jrj.com.cn/stock/sh/510300",
+      "jrj_timestamp": "2026-11-27T15:00:00+08:00",
+      "fund_nav": 4.1397,
+      "prior_fund_nav": 3.9741,
+      "nav_change_pct": 4.17,
+      "market_minus_nav_pct": 0.53869,
+      "eastmoney_nav_url": "https://fund.eastmoney.com/ETFN_zrljjz.html"
+    },
+    {
+      "code": "588000",
+      "close": 1.447,
+      "daily_pct": 17.36,
+      "jrj_url": "https://summary.jrj.com.cn/stock/sh/588000",
+      "jrj_timestamp": "2026-11-27T15:00:00+08:00",
+      "fund_nav": 1.4229,
+      "prior_fund_nav": 1.238,
+      "nav_change_pct": 14.94,
+      "market_minus_nav_pct": 1.69372,
+      "eastmoney_nav_url": "https://fund.eastmoney.com/ETFN_zrljjz.html"
+    }
+  ],
+  "finews": {
+    "asof": "2026-11-27",
+    "indices": [
+      {
+        "symbol": "000001.SH",
+        "name": "上证指数",
+        "value": 3606.49,
+        "change": 129.61,
+        "changePercent": 3.73
+      },
+      {
+        "symbol": "399001.SZ",
+        "name": "深证成指",
+        "value": 10814.02,
+        "change": 729.98,
+        "changePercent": 7.24
+      },
+      {
+        "symbol": "399006.SZ",
+        "name": "创业板指",
+        "value": 2443.96,
+        "change": 254.14,
+        "changePercent": 11.61
+      },
+      {
+        "symbol": "000300.SH",
+        "name": "沪深 300",
+        "value": 4063.06,
+        "change": 162.51,
+        "changePercent": 4.17
+      },
+      {
+        "symbol": "000688.SH",
+        "name": "科创 50",
+        "value": 1346.25,
+        "change": 176.26,
+        "changePercent": 15.07
+      },
+      {
+        "symbol": "000905.SH",
+        "name": "中证 500",
+        "value": 6313.63,
+        "change": 450.29,
+        "changePercent": 7.68
+      }
+    ],
+    "breadth": {
+      "turnover": 1999794450000,
+      "advancing": 5382,
+      "declining": 181,
+      "unchanged": 368,
+      "total": 5931
+    }
+  },
+  "four_index_crosscheck": {
+    "url": "https://stock.cngold.org/c/2026-11-27/c10908785.html",
+    "quotes": [
+      {
+        "code": "000001",
+        "close": 3606.49,
+        "daily_pct": 3.73
+      },
+      {
+        "code": "000016",
+        "close": 2834.68,
+        "daily_pct": 2.94
+      },
+      {
+        "code": "000300",
+        "close": 4063.06,
+        "daily_pct": 4.17
+      },
+      {
+        "code": "000688",
+        "close": 1346.25,
+        "daily_pct": 15.07
+      }
+    ]
+  },
+  "sse_weekly_crosscheck": "https://www.sse.com.cn/aboutus/mediacenter/conference/c/10839279/files/48e2348d45b64de68e8cdc0c213af6e1.pdf",
+  "note": "市价与净值涨幅分列。沪深成交不含北交所。"
+}

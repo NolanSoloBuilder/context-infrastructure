@@ -1,9 +1,9 @@
 {
   "version": 1,
   "automation_id": "automation-3",
-  "last_checked_session": "2026-11-25",
-  "report_date_beijing": "2026-11-26",
-  "updated_at_utc": "2026-11-25T23:32:52.033332+00:00",
+  "last_checked_session": "2026-12-03",
+  "report_date_beijing": "2026-12-04",
+  "updated_at_utc": "2026-12-03T23:36:59.810043+00:00",
   "basis": {
     "window": "(session - 364 calendar days, session]",
     "high": "intraday high in split-adjusted Yahoo OHLC series",
@@ -23,66 +23,66 @@
   "symbols": {
     "QQQM": {
       "provider_symbol": "QQQM",
-      "last_checked_session": "2026-11-25",
-      "close_usd": 261.05,
+      "last_checked_session": "2026-12-03",
+      "close_usd": 276.83,
       "high_52w_usd": 314.11,
       "high_date": "2026-10-06",
-      "drawdown_pct": 16.893495723273865,
-      "stage": "at_or_above_15",
-      "stage_since_session": "2026-11-24",
+      "drawdown_pct": 11.868453726401585,
+      "stage": "below_13",
+      "stage_since_session": "2026-12-01",
       "first_recorded_session": "2026-10-23",
       "last_highlight_report_date": "2026-11-20",
       "level_15_usd": 266.99,
       "level_25_usd": 235.58,
-      "gap_to_15_percentage_points": -1.8934957232738654,
-      "price_change_to_15_pct": 2.2767669028921578,
-      "previous_stage": "at_or_above_15",
+      "gap_to_15_percentage_points": 3.131546273598415,
+      "price_change_to_15_pct": -3.553263735866774,
+      "previous_stage": "below_13",
       "new_highlight": false,
       "initialization_note": "First recorded valid session; below near-entry range. No historical crossing is inferred.",
-      "verification_note": "收盘交叉核验；滚动高点沿用同口径复核，阶段未变。",
+      "verification_note": "12月3日Yahoo与StockScan收盘一致；QQQM高点差0.01美元，档位一致。",
       "historical_highlight_reason": "retrospective confirmation of11/5 crossing, current11/6 return to near_15",
       "historical_previous_verified_market_stage": "at_or_above_15",
-      "stage_since_precision": "confirmed by preceding Yahoo session and dated second-source closes; cross-checked current stage"
+      "stage_since_precision": "12/01 Stock Analysis cross-check of regular close 275.85, then 12/02 Yahoo/StockScan."
     },
     "VOO": {
       "provider_symbol": "VOO",
-      "last_checked_session": "2026-11-25",
-      "close_usd": 658.87,
+      "last_checked_session": "2026-12-03",
+      "close_usd": 679.48,
       "high_52w_usd": 718.47,
       "high_date": "2026-10-06",
-      "drawdown_pct": 8.29540245469278,
+      "drawdown_pct": 5.426809748493322,
       "stage": "below_13",
       "stage_since_session": "2026-10-23",
       "first_recorded_session": "2026-10-23",
       "last_highlight_report_date": null,
       "level_15_usd": 610.7,
       "level_25_usd": 538.85,
-      "gap_to_15_percentage_points": 6.7045975453072195,
-      "price_change_to_15_pct": -7.311078057886977,
+      "gap_to_15_percentage_points": 9.573190251506677,
+      "price_change_to_15_pct": -10.122520162477178,
       "previous_stage": "below_13",
       "new_highlight": false,
       "initialization_note": "First recorded valid session; below near-entry range. No historical crossing is inferred.",
-      "verification_note": "收盘交叉核验；滚动高点沿用同口径复核，阶段未变。"
+      "verification_note": "12月3日Yahoo与StockScan收盘一致；QQQM高点差0.01美元，档位一致。"
     },
     "BRK.B": {
       "provider_symbol": "BRK-B",
-      "last_checked_session": "2026-11-25",
-      "close_usd": 579.32,
+      "last_checked_session": "2026-12-03",
+      "close_usd": 574.46,
       "high_52w_usd": 596.92,
       "high_date": "2026-11-12",
-      "drawdown_pct": 2.9484648009491243,
+      "drawdown_pct": 3.762648261073498,
       "stage": "below_13",
       "stage_since_session": "2026-10-23",
       "first_recorded_session": "2026-10-23",
       "last_highlight_report_date": null,
       "level_15_usd": 507.38,
       "level_25_usd": 447.69,
-      "gap_to_15_percentage_points": 12.051535199050875,
-      "price_change_to_15_pct": -12.417662086584292,
+      "gap_to_15_percentage_points": 11.237351738926503,
+      "price_change_to_15_pct": -11.676705079552985,
       "previous_stage": "below_13",
       "new_highlight": false,
       "initialization_note": "First recorded valid session; below near-entry range. No historical crossing is inferred.",
-      "verification_note": "收盘交叉核验；滚动高点沿用同口径复核，阶段未变。"
+      "verification_note": "12月3日Yahoo与StockScan收盘一致；QQQM高点差0.01美元，档位一致。"
     }
   },
   "highlighted_symbols": [],
@@ -133,18 +133,12 @@
       "basis": "Fresh dated second source corroborates current close and rolling high; differing StockAnalysis close disclosed. No stage change."
     },
     "VOO": {
-      "resolved_session": "2026-11-05",
-      "old_deferred_check": {
-        "attempted_session": "2026-11-04",
-        "attempted_at_utc": "2026-11-04T23:38:43.978893+00:00",
-        "reason": "Unresolved dated regular close discrepancy; preserve last valid symbol state",
-        "yahoo_close": 704.78,
-        "second_close": 704.74,
-        "yahoo_high": 718.47,
-        "last_valid_session": "2026-11-03",
-        "verification_file": "/Users/xuhao/Documents/Other/context-infrastructure/contexts/survey_sessions/us_market_daily/2026-11-05/verification.json"
+      "superseded_check": {
+        "session": "2026-12-02",
+        "reason": "Yahoo 679.17; StockScan 681.24; Stock Analysis 679.28 is an intraday observation. High 718.47 confirmed, drawdown stages agree below 13%, formal close state retained pending dated closing source."
       },
-      "basis": "Fresh dated second source corroborates current close and rolling high; differing StockAnalysis close disclosed. No stage change."
+      "resolved_session": "2026-12-03",
+      "note": "12月3日收盘已核；12月2日源差仍保留在本条记录。"
     },
     "QQQM": {
       "resolved_session": "2026-11-06",
@@ -181,8 +175,8 @@
   ],
   "publication": {
     "status": "succeeded",
-    "version": 40,
-    "date_beijing": "2026-11-26",
-    "market_session": "2026-11-25"
+    "version": 45,
+    "date_beijing": "2026-12-04",
+    "market_session": "2026-12-03"
   }
 }

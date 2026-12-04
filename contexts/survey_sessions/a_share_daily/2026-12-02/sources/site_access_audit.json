@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-02T09:07:18.271994+08:00",
+  "deployment_status": "succeeded",
+  "version": 44,
+  "expected_report_date": "2026-12-02",
+  "last_verified_report_date": "2026-12-01",
+  "anonymous_readback": "blocked_http_403",
+  "checks": [
+    {
+      "url": "https://ashare.forgepane.com/",
+      "http": 403,
+      "cf_ray": "a6366dab3a101889-SEA",
+      "response_title": "Attention Required! | Cloudflare"
+    },
+    {
+      "url": "https://ashare.forgepane.com/report-meta.json",
+      "http": 403,
+      "cf_ray": "a6366dabb8981f56-LAX",
+      "response_title": "Attention Required! | Cloudflare"
+    },
+    {
+      "url": "https://a-share.forgepane.com/",
+      "http": 403,
+      "cf_ray": "a6366dae8ade1ed6-LAX",
+      "response_title": "Attention Required! | Cloudflare"
+    },
+    {
+      "url": "https://a-share.forgepane.com/report-meta.json",
+      "http": 403,
+      "cf_ray": "a6366daddcaa1f64-SEA",
+      "response_title": "Attention Required! | Cloudflare"
+    }
+  ],
+  "ui_title": "Attention Required! | Cloudflare",
+  "cause": "公开请求在Cloudflare被拦截，具体拦截规则尚未核实"
+}

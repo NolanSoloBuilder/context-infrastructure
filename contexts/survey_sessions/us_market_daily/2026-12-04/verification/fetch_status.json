@@ -1,0 +1,82 @@
+{
+  "investing_new.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/investing/new/.rss",
+    "bytes": 0
+  },
+  "investing_top.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/investing/top/.rss?t=day",
+    "bytes": 0
+  },
+  "stocks_new.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/stocks/new/.rss",
+    "bytes": 0
+  },
+  "stocks_top.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/stocks/top/.rss?t=day",
+    "bytes": 0
+  },
+  "SecurityAnalysis_new.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/SecurityAnalysis/new/.rss",
+    "bytes": 0
+  },
+  "SecurityAnalysis_top.rss": {
+    "status": "404",
+    "url": "https://www.reddit.com/r/SecurityAnalysis/top/.rss?t=day",
+    "bytes": 266
+  },
+  "ValueInvesting_new.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/ValueInvesting/new/.rss",
+    "bytes": 0
+  },
+  "ValueInvesting_top.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/ValueInvesting/top/.rss?t=day",
+    "bytes": 0
+  },
+  "Bogleheads_new.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/Bogleheads/new/.rss",
+    "bytes": 0
+  },
+  "Bogleheads_top.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/Bogleheads/top/.rss?t=day",
+    "bytes": 0
+  },
+  "ETFs_new.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/ETFs/new/.rss",
+    "bytes": 0
+  },
+  "ETFs_top.rss": {
+    "status": "429",
+    "url": "https://www.reddit.com/r/ETFs/top/.rss?t=day",
+    "bytes": 0
+  },
+  "finews_latest.json": {
+    "status": "200",
+    "url": "https://finews.fyi/api/reports/latest",
+    "bytes": 24812
+  },
+  "finews_2026-12-03.json": {
+    "status": "200",
+    "url": "https://finews.fyi/api/reports/2026-12-03",
+    "bytes": 24812
+  },
+  "DGS2.csv": {
+    "status": "200",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-11-30",
+    "bytes": 70
+  },
+  "DGS10.csv": {
+    "status": "200",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-30",
+    "bytes": 71
+  }
+}

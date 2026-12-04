@@ -1,0 +1,38 @@
+{
+  "window_start": "2026-11-29T09:00:00+08:00",
+  "window_end": "2026-11-30T09:00:00+08:00",
+  "message_count": 40,
+  "complete_api_window": true,
+  "candidate_count": 27,
+  "reviewed": [
+    {
+      "message_id": "om_x100b7ff5dcd01cacce8612f23f63c31",
+      "kind": "回答",
+      "source_time": "2026-11-29 20:21+08:00",
+      "sync_create_time": "1795954978123",
+      "sync_update_time": "1795954978123",
+      "content_sha256": "1d3d30c556485ed596fde7f6da0cfc124b16359f8ada9ed3e1f32209605d2c08",
+      "summary": "11月29日20:21，作者沿用对上证和创业板的阶段性反弹判断，并区分反弹配置与长期配置情境。具体点位与概率属于作者判断。"
+    },
+    {
+      "message_id": "om_x100b7f8e575318a4cf55d1ae5890bde",
+      "kind": "回答",
+      "source_time": "2026-11-29 11:48+08:00",
+      "sync_create_time": "1795924378391",
+      "sync_update_time": "1795924378391",
+      "content_sha256": "75ba5169cdf7311ef02a6da5013c37a11da8e430acecafaae7043b67540425dd",
+      "summary": "11月29日11:48，作者认为创业板与沪深300的行业机会来源比恒生科技更广，并区分行业集中与宽基配置。"
+    },
+    {
+      "message_id": "om_x100b7ff7d96d2ca4ce8e1bacb70d552",
+      "kind": "新动态",
+      "source_time": "2026-11-29 22:39+08:00",
+      "sync_create_time": "1795963258286",
+      "sync_update_time": "1795963258286",
+      "content_sha256": "e64207ea074018025368df563c497475107e2f9e5fa780810d4b000305cb0cb5",
+      "summary": "11月29日22:39，群同步显示作者发布低位建仓与双创反弹的专题。同步仅给出开头，具体执行条件待完整内容。"
+    }
+  ],
+  "provenance": "群同步作者观点",
+  "coverage_warning": "同主题重复答复只保留一条。仅涵盖可核验的群同步答复。"
+}

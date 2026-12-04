@@ -1,0 +1,37 @@
+{
+  "source_url": "https://www.sina.cn/news/detail/5372160404881779.html",
+  "published_at": "2026-12-03T21:58:00+08:00",
+  "image_asof": "2026-12-03",
+  "issue": "3028",
+  "image_url": "https://wx3.sinaimg.cn/large/0063nN1zly1ijo17fa3wcj30h61ck7sp.jpg",
+  "image_sha256": "fe9299997ab286511dbb76f953a27ef676ec4371aa5a2c0675c82f03feeffa11",
+  "body_archive_sha256": "4296c38265c408900be0faaab6d6ddab4c8b44c6fbbf202a93a2984b5e70df23",
+  "overall_star": 4.9,
+  "previous_valid": {
+    "issue": "3027",
+    "asof": "2026-12-02",
+    "overall_star": 4.9
+  },
+  "classes": {
+    "低估": 20,
+    "正常": 31,
+    "高估": 0
+  },
+  "classification_changes": [],
+  "excluded_images": [
+    {
+      "scope": "红利专题估值与分红次数",
+      "asof": "2026-12-02",
+      "url": "https://wx2.sinaimg.cn/large/0063nN1zly1ijo17ifofcj31g82cpx2u.jpg",
+      "sha256": "5fb4a0064b78dd627aa270a24e305be309f0bcab0a082ab7ef0b5548ca0d60ff",
+      "local": "sources/lsd_3028_dividend_valuation.jpg"
+    },
+    {
+      "scope": "红利与现金流行业权重",
+      "asof": "2026-12-02",
+      "url": "https://wx4.sinaimg.cn/large/0063nN1zly1ijo17ki4y5j32d017c4cp.jpg",
+      "sha256": "0f7b184c88ef82954d65d7d0029851f27eb552c5cdd1fab22643e71ab3b3e1b5",
+      "local": "sources/lsd_3028_dividend_sector.jpg"
+    }
+  ]
+}

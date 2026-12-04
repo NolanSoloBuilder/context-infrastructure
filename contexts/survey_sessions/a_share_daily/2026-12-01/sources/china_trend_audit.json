@@ -1,0 +1,52 @@
+{
+  "cutoff": "2026-12-01T09:00:00+08:00",
+  "count": 7,
+  "expected": 7,
+  "failures": [],
+  "stale_histories": {},
+  "provider": "腾讯财经海外日线；各标的独立日期；单一提供方",
+  "alternative_endpoint_results": [
+    {
+      "symbol": "usBABA.N",
+      "asof": "2026-11-30",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usBABA.N,day,,,1000,qfq"
+    },
+    {
+      "symbol": "usBIDU.OQ",
+      "asof": "2026-11-30",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usBIDU.OQ,day,,,1000,qfq"
+    },
+    {
+      "symbol": "usJD.OQ",
+      "asof": "2026-11-30",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usJD.OQ,day,,,1000,qfq"
+    },
+    {
+      "symbol": "usKWEB.AM",
+      "asof": "2026-11-30",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usKWEB.AM,day,,,1000,qfq"
+    },
+    {
+      "symbol": "usNTES.OQ",
+      "asof": "2026-11-30",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usNTES.OQ,day,,,1000,qfq"
+    },
+    {
+      "symbol": "usPDD.OQ",
+      "asof": "2026-11-30",
+      "overlap": 1000,
+      "basis": "day",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usPDD.OQ,day,,,1000,qfq"
+    }
+  ]
+}

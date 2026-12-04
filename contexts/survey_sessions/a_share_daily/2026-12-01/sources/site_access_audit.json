@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-01T09:08:08.717592+08:00",
+  "url": "https://ashare.forgepane.com/",
+  "anonymous_http": 200,
+  "matched_revision": "27517f4d7895a2ba016f55ba6892a11bd1a157067bc4b926addbe98e8be1f37b",
+  "report_date": "2026-11-30",
+  "html_sha256": "72de88a60355687490a919b58372136161bc943144e4d30771001aa110dad74f",
+  "ordinary_ipv4_dns_resolvers": [
+    "system",
+    "223.5.5.5",
+    "119.29.29.29",
+    "1.1.1.1"
+  ],
+  "both_returned_ipv4_edges_http_200": true,
+  "ipv6_test_note": "本机没有IPv6网络状态，无法实测IPv6路径。",
+  "sites_access": "public",
+  "sites_domain_and_ssl": "active",
+  "sites_worker_errors_last_45_minutes": 0,
+  "browser": "Codex内置浏览器渲染11月30日正文，无登录提示。",
+  "secondary_domain": {
+    "url": "https://a-share.forgepane.com/",
+    "status": 200,
+    "same_site_revision": true,
+    "html_sha256": "02c5ae533d2e7d1920e4d809df89b63c4e8e2a5a4f99fcd3afb6ec515e1d7d57"
+  },
+  "legacy_platform_domain": {
+    "host": "nolan-a-share-daily.choice-calf-0415.chatgpt.site",
+    "result": "当前网络先后出现证书验证失败和TLS连接重置。"
+  },
+  "user_failure_reproduced": false,
+  "zone_configuration_changed": false,
+  "next_evidence": "失败端原地址、完整错误码及时间、浏览器或应用；Cloudflare提示页保留Ray ID。",
+  "after_deployment": {
+    "report_date": "2026-12-01",
+    "fixed_revision": "e78c2aa3b0113ea67ea6df762ed37c54718a6036e451b0e32812ff9b43468580",
+    "fixed_report_meta_verified": true,
+    "secondary_meta_and_html_match": true,
+    "transient_revision_mismatch_after_deploy": true,
+    "user_failure_reproduced": false
+  }
+}

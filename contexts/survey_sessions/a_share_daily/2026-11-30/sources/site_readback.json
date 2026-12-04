@@ -1,0 +1,28 @@
+{
+  "url": "https://ashare.forgepane.com/",
+  "report_date": "2026-11-30",
+  "revision": "27517f4d7895a2ba016f55ba6892a11bd1a157067bc4b926addbe98e8be1f37b",
+  "html_sha256": "bb90316dcb5f1daade190c0c30c680f4c01be5c1d68c4d5eb2285bd1201d81d6",
+  "raw_response_sha256": "aaefc5da62b444b454a7a4534b6c3378960c2c5fd23c5836c210c60af82948bb",
+  "meta_matches_dist": true,
+  "authored_html_matches_dist": true,
+  "cloudflare_edge_script_paths": [
+    "/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "/cdn-cgi/challenge-platform/scripts/precursor/main.js"
+  ],
+  "homepage": {
+    "http": 200,
+    "tls_verify": 0,
+    "transferred_bytes": 2327352,
+    "seconds": 3.630632,
+    "edge_address": "104.21.53.208"
+  },
+  "metadata": {
+    "http": 200,
+    "tls_verify": 0,
+    "transferred_bytes": 218,
+    "seconds": 0.596265,
+    "edge_address": "172.67.218.212"
+  },
+  "checked_at": "2026-11-30T09:02:39.148953+08:00"
+}

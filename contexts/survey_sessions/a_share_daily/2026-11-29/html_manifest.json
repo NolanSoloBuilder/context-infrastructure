@@ -1,0 +1,36 @@
+{
+  "report_date_beijing": "2026-11-29",
+  "market_session": "2026-11-27",
+  "generated_at_utc": "2026-11-29T01:00:10.342Z",
+  "source_markdown_sha256": "0b618521e83b8810fb72d04d6b5e4676c4db6fefb4f08cb490923fbd3833ba44",
+  "html_sha256": "a84db49e8362b62d1288cb6f935bce5acb3be5d74075fa7c1b6307ec024749c6",
+  "html_bytes": 3899028,
+  "embedded_chart_files": [
+    "sources/lsd_3024_regular.jpg",
+    "market.svg"
+  ],
+  "embedded_appendices": [],
+  "downloadable_evidence": [
+    "sources/quote_crosscheck.json",
+    "trend_metrics.json",
+    "sources/feishu_author_digest.json",
+    "market.json",
+    "valuation_all.json",
+    "sources/lsd_3024_regular.jpg",
+    "valuation_cheap.json",
+    "market.svg",
+    "sources/source_audit.json",
+    "sources/china_trend_audit.json"
+  ],
+  "content_policy": "Reviewed report is the content source; no fetching or price recomputation; images and linked local evidence embedded for offline use.",
+  "shared_style": "../us_market_daily/report.css",
+  "shared_interactions": "../us_market_daily/report_interactions.js",
+  "shared_style_sha256": "b666acafe04dc7589bc699b718a6cae307ffad248995642af0282e5f9bbda2fc",
+  "content_revision": "5d489b6e7c50aecf4162d396959cfc0e3cc208284e7bdabda4c1d3035151d25b",
+  "refresh_script_sha256": "322855d89211291617ae0083134dd27cc0bbbb1c0263c531113f0f6415a1cca4",
+  "trend_asof": "2026-11-27",
+  "trend_script_sha256": "29696f29e221e565a5b7e13972b02fe1a1208ae255c5ddda39e759fce5fecb74",
+  "mobile_style": "report_mobile.css",
+  "mobile_style_sha256": "34c361dee0ebc55ee109dff74aa17d37d5a2d673a62f6e8c8fc44aba774eb080",
+  "shared_interactions_sha256": "830aaee3dd18ec06738a5d2e462db8f9f0310a4b2eb987d63376ce565c4efb5f"
+}

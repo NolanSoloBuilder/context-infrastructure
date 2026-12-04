@@ -1,0 +1,47 @@
+{
+  "window_start": "2026-12-01T09:00:00+08:00",
+  "window_end": "2026-12-02T09:00:00+08:00",
+  "message_count": 30,
+  "complete_api_window": true,
+  "candidate_count": 30,
+  "reviewed": [
+    {
+      "message_id": "om_x100b7fdd6851c0a4c061a970b31e3ef",
+      "kind": "回答",
+      "source_time": "2026-12-01 17:24+08:00",
+      "sync_create_time": "1796117098066",
+      "sync_update_time": "1796117098066",
+      "content_sha256": "24887d5d5ba5118637b9e2dd3deebe02d0dee8aa3dcd20cd5ab019145e5f10c2",
+      "summary": "作者回答称沪深300尚未进入他定义的低估区。"
+    },
+    {
+      "message_id": "om_x100b7fd816e94ca0b3725194e5e7c68",
+      "kind": "回答",
+      "source_time": "2026-12-01 21:02+08:00",
+      "sync_create_time": "1796130178698",
+      "sync_update_time": "1796130178698",
+      "content_sha256": "48e5375907d1daffb4d42e6a7f6a8003cdd4eb8d588274ca266612bb2f7d73ab",
+      "summary": "作者认为资金拆分和节奏应与个人承受力相配，并说明现在主要公开观点，较少公开自己的操作。"
+    },
+    {
+      "message_id": "om_x100b7fdccf77dca0b0b11a6e85b455b",
+      "kind": "回答",
+      "source_time": "2026-12-01 16:39+08:00",
+      "sync_create_time": "1796114459956",
+      "sync_update_time": "1796114459956",
+      "content_sha256": "8915da1b30e60cf4e97a775d14fab5f5ac7d5234904e393393fe4ccd7652585b",
+      "summary": "作者表示此前收盘尚不足以确认有效突破60日线，也未给出有高把握的方向或止盈位置。"
+    },
+    {
+      "message_id": "om_x100b7fdc826d44a8cea1826cb038139",
+      "kind": "回答",
+      "source_time": "2026-12-01 17:00+08:00",
+      "sync_create_time": "1796115658369",
+      "sync_update_time": "1796115658369",
+      "content_sha256": "6675a2317ea78b850ae6a9a40995dcdb34e67e5886dc4d15523ea3e226baa6ad",
+      "summary": "作者仍将创业板和科创50作为反弹观察对象，认为创业板覆盖行业更广。相关点位与反弹判断属于作者观点。"
+    }
+  ],
+  "provenance": "群同步作者观点",
+  "coverage_warning": "索引答复和重复引用未单列；知识星球原始全文与完整仓位未核实。"
+}

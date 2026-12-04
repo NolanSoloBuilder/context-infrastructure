@@ -1,0 +1,77 @@
+{
+  "asof": "2026-11-30",
+  "indexes": {
+    "000001": {
+      "close": 3674.49,
+      "tencent_spot_daily_pct": 1.89,
+      "finews": {
+        "symbol": "000001.SH",
+        "name": "上证指数",
+        "value": 3674.49,
+        "change": 68,
+        "changePercent": 1.89
+      }
+    },
+    "000016": {
+      "close": 2850.91,
+      "tencent_spot_daily_pct": 0.57,
+      "finews": null
+    },
+    "000300": {
+      "close": 4114.32,
+      "tencent_spot_daily_pct": 1.26,
+      "finews": {
+        "symbol": "000300.SH",
+        "name": "沪深 300",
+        "value": 4114.32,
+        "change": 51.26,
+        "changePercent": 1.26
+      }
+    },
+    "000688": {
+      "close": 1422.0,
+      "tencent_spot_daily_pct": 5.63,
+      "finews": {
+        "symbol": "000688.SH",
+        "name": "科创 50",
+        "value": 1422,
+        "change": 75.75,
+        "changePercent": 5.63
+      }
+    }
+  },
+  "etfs": {
+    "510050": {
+      "close": 2.971,
+      "jrj_source": "https://summary.jrj.com.cn/stock/sh/510050",
+      "jrj_daily_pct": 0.3,
+      "nav": 2.9726,
+      "prior_nav": 2.9563,
+      "nav_daily_pct": 0.55,
+      "market_premium_pct": -0.053824934400859004,
+      "provider_display": "0.05%"
+    },
+    "510300": {
+      "close": 4.183,
+      "jrj_source": "https://summary.jrj.com.cn/stock/sh/510300",
+      "jrj_daily_pct": 0.5,
+      "nav": 4.192,
+      "prior_nav": 4.1397,
+      "nav_daily_pct": 1.26,
+      "market_premium_pct": -0.21469465648855657,
+      "provider_display": "0.21%"
+    },
+    "588000": {
+      "close": 1.499,
+      "jrj_source": "https://summary.jrj.com.cn/stock/sh/588000",
+      "jrj_daily_pct": 3.59,
+      "nav": 1.503,
+      "prior_nav": 1.4229,
+      "nav_daily_pct": 5.63,
+      "market_premium_pct": -0.26613439787090964,
+      "provider_display": "0.27%"
+    }
+  },
+  "nav_source": "https://fund.eastmoney.com/etf.html",
+  "note": "ETF二级市场涨跌、ETF单位净值涨跌及基准指数涨跌各按独立序列记录。溢价按市价÷单位净值−1计算。"
+}

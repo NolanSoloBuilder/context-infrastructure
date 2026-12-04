@@ -1,0 +1,33 @@
+{
+  "captured_at": "2026-12-02T23:35:34.042318+00:00",
+  "state_advanced": false,
+  "reddit_rss": {
+    "requests": 12,
+    "429": 11,
+    "404": 1
+  },
+  "threads": [
+    {
+      "title": "r/stocks 12月2日日帖",
+      "url": "https://www.reddit.com/r/stocks/comments/1yasvol/rstocks_daily_discussion_wednesday_dec_02_2026/",
+      "event_date": "2026-12-02",
+      "exact_post_time": null,
+      "status": "仅讨论线索，未纳入验证交易依据"
+    },
+    {
+      "title": "r/thewallstreet 12月2日讨论",
+      "url": "https://www.reddit.com/r/thewallstreet/comments/1ybaim1/nightly_discussion_december_02_2026/",
+      "event_date": "2026-12-02",
+      "exact_post_time": null,
+      "status": "仅讨论线索，未纳入验证交易依据"
+    }
+  ],
+  "finews": {
+    "title": "FiNews 12月2日公开报告",
+    "url": "https://finews.fyi/api/reports/2026-12-02",
+    "report_date": "2026-12-02",
+    "updated_at_raw": "2026-12-02 23:31:37",
+    "time_zone": null,
+    "scope": "indices, summary_md, selected earnings news"
+  }
+}
