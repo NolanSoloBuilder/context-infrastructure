@@ -1,0 +1,38 @@
+{
+  "window_start": "2026-12-05T09:00:00+08:00",
+  "window_end": "2026-12-06T09:00:00+08:00",
+  "message_count": 15,
+  "complete_api_window": true,
+  "candidate_count": 13,
+  "reviewed": [
+    {
+      "message_id": "om_x100b7e75f9d290a0ce16a32e770dabf",
+      "kind": "回答",
+      "source_time": "2026-12-05 22:09+08:00",
+      "sync_create_time": "1796479858230",
+      "sync_update_time": "1796479858230",
+      "content_sha256": "c556235dc1f965d876bc87ba705e68223d3bfad55705722af69c758b5c9d9af5",
+      "summary": "12月5日22:09，作者在讨论现金时强调保留后续参与机会。未给出实际持仓比例。"
+    },
+    {
+      "message_id": "om_x100b7e0dbd56f0a0c065611a9082b0d",
+      "kind": "回答",
+      "source_time": "2026-12-05 13:20+08:00",
+      "sync_create_time": "1796448057997",
+      "sync_update_time": "1796448057997",
+      "content_sha256": "30a3882cca45a17c30d75817f2db2a949129fd178820d55e5345f965349e8cdb",
+      "summary": "12月5日13:20，作者澄清此前提到的反弹起点有前提。该答复没有给出可独立核验的反弹触发条件。"
+    },
+    {
+      "message_id": "om_x100b7e0d9b7a88a0b4ccea47f70d0d6",
+      "kind": "回答",
+      "source_time": "2026-12-05 13:11+08:00",
+      "sync_create_time": "1796447579731",
+      "sync_update_time": "1796447579731",
+      "content_sha256": "b7389e7a8cccaf907d8619d6b87a00c9338ec942be6716e4d60227544ad30386",
+      "summary": "12月5日13:11，作者把沪深300归为相对稳健方向、双创归为弹性方向，认为分配因人而异。未披露实际仓位。"
+    }
+  ],
+  "provenance": "群同步作者观点",
+  "coverage_warning": "省略重复索引与无关答复。原星球全文和作者实际仓位未核实。"
+}

@@ -1,0 +1,36 @@
+{
+  "asof": "2026-12-04",
+  "issue": "3029",
+  "published_at": "2026-12-04T21:45:00+08:00",
+  "article": "https://www.sina.cn/news/detail/5372519555009151.html",
+  "original_image": "https://wx4.sinaimg.cn/large/0063nN1zly1ijp6gggwigj30gs1c84mb.jpg",
+  "sha256": "27826f974c78bdc6a2c756e4b5eaf6199859f1c444ca43109be99c7e972bfdde",
+  "counts": {
+    "低估": 24,
+    "正常": 27,
+    "高估": 0
+  },
+  "classification_changes": [
+    {
+      "name": "中证A100",
+      "previous": "正常",
+      "current": "低估"
+    },
+    {
+      "name": "创业板",
+      "previous": "正常",
+      "current": "低估"
+    },
+    {
+      "name": "北证50",
+      "previous": "正常",
+      "current": "低估"
+    },
+    {
+      "name": "中证1000",
+      "previous": "正常",
+      "current": "低估"
+    }
+  ],
+  "scope": "12月4日常规估值原图全部指数，十年期国债单列，不计入总数"
+}

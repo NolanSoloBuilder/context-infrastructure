@@ -1,0 +1,831 @@
+{
+  "asof_session": "2026-12-04",
+  "generated_at_utc": "2026-12-04T23:33:06.028733+00:00",
+  "method": {
+    "prices": "Yahoo daily OHLC close; split-adjusted provider series, not dividend-reinvested total returns",
+    "drawdown": "100*(close / max(high in (date-364 calendar days,date]) - 1)",
+    "volume_baseline": "20 preceding sessions, excluding report session",
+    "screening_levels": "52-week intraday high * .85 / .75, cents rounded half-up; observation only"
+  },
+  "sources": [
+    {
+      "symbol": "AAPL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "AAPL.json",
+      "sha256": "53232f42f9bf84027af6fd7eb39791d5b55e022f7062a319cab81c9a43a1f016",
+      "file_saved_utc": "2026-12-04T23:33:04.258227+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "ACN",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ACN?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "ACN.json",
+      "sha256": "5bcd20faec85a0542070e8cc7c7434823e3938e88a9048fdfc3c315ebde6a528",
+      "file_saved_utc": "2026-12-04T23:33:03.596256+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "AIQ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "AIQ.json",
+      "sha256": "a68348bc4152362c4d52d8b7d69ac4d05bec6a70b0af252b2fd9dc46d6c616c2",
+      "file_saved_utc": "2026-12-04T23:33:01.568268+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "AMZN",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "AMZN.json",
+      "sha256": "79bebd303dc451c9237f9ff3cb465989fb1a1efe6426b157826c2196177bfc1e",
+      "file_saved_utc": "2026-12-04T23:33:02.383807+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "ANT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ANT?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "ANT.json",
+      "sha256": "cd9a8b0340df71a3143b1b739ced5fc321f9b67e08d4dfb38d30dad5a057334b",
+      "file_saved_utc": "2026-12-04T23:33:02.280189+00:00",
+      "first_session": "2026-11-19",
+      "last_session": "2026-12-04",
+      "bars": 11,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "ATS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ATS?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "ATS.json",
+      "sha256": "775699cb8c2062d4a0cb8fa1f21aa45f64859aaa3a504195f714eb098503db0b",
+      "file_saved_utc": "2026-12-04T23:33:02.025419+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "BA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BA?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "BA.json",
+      "sha256": "7d10aa9996cb50cc60d76d766d60231ff422a66bca038ee9ab41f5f0ed6db7b4",
+      "file_saved_utc": "2026-12-04T23:33:04.050101+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "BOTZ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BOTZ?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "BOTZ.json",
+      "sha256": "893d640fca6801fa6478b649e508b4141b8d5a2f77dffedcba4fb46dab105f80",
+      "file_saved_utc": "2026-12-04T23:33:01.434264+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "BRK-B",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "BRK-B.json",
+      "sha256": "dd0abdd659270d059611f564580f3b6ed2a0de02b3e72aeed51916553e0437db",
+      "file_saved_utc": "2026-12-04T23:33:00.167135+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "CGNX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CGNX?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "CGNX.json",
+      "sha256": "47bc1e007cbb3c3c714c393d94e462e1d9552786dff2d7fe2650d74ae4e2d627",
+      "file_saved_utc": "2026-12-04T23:33:02.046903+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "CRM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CRM?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "CRM.json",
+      "sha256": "83165b0bd937473205fd733263faf55b6ac38dbb6480b422e63e5555f8f67b06",
+      "file_saved_utc": "2026-12-04T23:33:03.124594+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "DRAM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DRAM?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "DRAM.json",
+      "sha256": "1db99087521a0d2ab5d8fd5c79d76f3070ba8b69ad9ec9559a05bc987c6022c4",
+      "file_saved_utc": "2026-12-04T23:33:01.033212+00:00",
+      "first_session": "2026-04-02",
+      "last_session": "2026-12-04",
+      "bars": 171,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "EPAM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EPAM?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "EPAM.json",
+      "sha256": "09c3511937eba9af0373b17be1ca62934d5f595c6082d30d20f661b465bef060",
+      "file_saved_utc": "2026-12-04T23:33:03.645846+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "GEHC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GEHC?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "GEHC.json",
+      "sha256": "63e8b4e0295e1a71f2afe6ec11c3d5e7b9155be7fec5b3911921f94a4105b2d3",
+      "file_saved_utc": "2026-12-04T23:33:03.410816+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "GOOG",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOG?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "GOOG.json",
+      "sha256": "04f57becbfbf4526fa89b46c31c308889c3daa1d25003110de7e27b40a7bcd95",
+      "file_saved_utc": "2026-12-04T23:33:04.409952+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "GOOGL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "GOOGL.json",
+      "sha256": "afb3d7819f6df41d6aca935bebb723bd801160f9abf5dd1fe2c824016b2cadd7",
+      "file_saved_utc": "2026-12-04T23:33:02.221964+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "IGV",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IGV?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "IGV.json",
+      "sha256": "6fb11ec414464e9d9a829db53b7e50d5417965153c98d0474bc42b621a528e9e",
+      "file_saved_utc": "2026-12-04T23:33:01.157026+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "IHI",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IHI?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "IHI.json",
+      "sha256": "4cbdad2ad6b9dfb0b593ae62d887e4c697ba764090dc7841d2f842910ac99733",
+      "file_saved_utc": "2026-12-04T23:33:01.156472+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "INTC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "INTC.json",
+      "sha256": "4886a381e5580b82be2fd2862d864778ff6435a0c8044e0df4876059227f5a06",
+      "file_saved_utc": "2026-12-04T23:33:02.671820+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "ISRG",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ISRG?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "ISRG.json",
+      "sha256": "5f74a59ce3c46dc8199c3955fa24e08c8006e45c611f534de15311cb2bfc0799",
+      "file_saved_utc": "2026-12-04T23:33:03.494696+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "KORU",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/KORU?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "KORU.json",
+      "sha256": "1fa6997e3cf2cacf248b9cd1246c9c41f4dd66fc8d38b855f1e75cf88a7c39b9",
+      "file_saved_utc": "2026-12-04T23:33:01.572494+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1739197800": {
+          "date": 1739197800,
+          "numerator": 1.0,
+          "denominator": 10.0,
+          "splitRatio": "1:10"
+        },
+        "1784122200": {
+          "date": 1784122200,
+          "numerator": 20.0,
+          "denominator": 1.0,
+          "splitRatio": "20:1"
+        }
+      }
+    },
+    {
+      "symbol": "MAGS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MAGS?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "MAGS.json",
+      "sha256": "53f92c936ceca7670c59014aeff9b3450a34ce7a7e252b2a2b589497bed7e124",
+      "file_saved_utc": "2026-12-04T23:33:00.663838+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "MRNA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MRNA?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "MRNA.json",
+      "sha256": "1722f0f47f436507bd24aa9bf75d8b9ef228406c482d1e97baaf515232d0b66c",
+      "file_saved_utc": "2026-12-04T23:33:02.835346+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "MSFT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "MSFT.json",
+      "sha256": "9f833184e6b34f53b087c64f515c556cc5b3276da145809196d39f7a01dcfd08",
+      "file_saved_utc": "2026-12-04T23:33:03.278996+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "NOW",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "NOW.json",
+      "sha256": "548d1c4a373d87b3de4ad606e62302ea1598950fdc2c03ded93d3e2498e5e83e",
+      "file_saved_utc": "2026-12-04T23:33:03.040735+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1766068200": {
+          "date": 1766068200,
+          "numerator": 5.0,
+          "denominator": 1.0,
+          "splitRatio": "5:1"
+        }
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "NVDA.json",
+      "sha256": "2d9af443312af21ad1a388458a611f5512824aa88b4e00388b3bbdfd482c0c77",
+      "file_saved_utc": "2026-12-04T23:33:02.448366+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "PLTR",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "PLTR.json",
+      "sha256": "c38e1a5f5fea924e26245319d5170636fad033be967136785a4937d5c5921994",
+      "file_saved_utc": "2026-12-04T23:33:03.209062+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "QQQM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQM?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "QQQM.json",
+      "sha256": "e4ed99d99e9e226e31b8663908679fc5684c803803e04e04ad6e23189ef088e7",
+      "file_saved_utc": "2026-12-04T23:33:00.167488+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "RRX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/RRX?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "RRX.json",
+      "sha256": "ff66cdbdce68ee99eeab379e680aa6e0a5284fbbfa259e9cfe608b7d73f8f34d",
+      "file_saved_utc": "2026-12-04T23:33:02.000033+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "SCHD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SCHD?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SCHD.json",
+      "sha256": "df7b579644d46e8b40bdb221eb4487e1bea029bf341b04241f0fcca659b38fe6",
+      "file_saved_utc": "2026-12-04T23:33:00.170261+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "SGOV",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGOV?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SGOV.json",
+      "sha256": "0b880c740638dc61062733540f53d3d5649cc91eab73643ec0878236dbc1a5bb",
+      "file_saved_utc": "2026-12-04T23:33:06.011573+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "SKHY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SKHY?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SKHY.json",
+      "sha256": "f7f71fa252b9c81ff032c18c67b79739a955a0fd2a3b27e91268833e29b81de5",
+      "file_saved_utc": "2026-12-04T23:33:02.537704+00:00",
+      "first_session": "2026-07-10",
+      "last_session": "2026-12-04",
+      "bars": 104,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "SMH",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SMH?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SMH.json",
+      "sha256": "b565ef499d6d29c6302410db7fa4b6fd79e47f7bb6f9f53b658db887f9824bd4",
+      "file_saved_utc": "2026-12-04T23:33:05.547757+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "SNDK",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SNDK?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SNDK.json",
+      "sha256": "e548d46369b90b3079d4c6a26b7464c6f8c8c152ee4a9008d15005ccfc1275c0",
+      "file_saved_utc": "2026-12-04T23:33:02.747561+00:00",
+      "first_session": "2025-02-13",
+      "last_session": "2026-12-04",
+      "bars": 455,
+      "currency": "USD",
+      "splits": {
+        "1795185000": {
+          "date": 1795185000,
+          "numerator": 8.0,
+          "denominator": 1.0,
+          "splitRatio": "8:1"
+        }
+      }
+    },
+    {
+      "symbol": "SOFI",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOFI?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SOFI.json",
+      "sha256": "d4dc470ee0e9f4c5dfb734d8c79a68cdcfa26e73a35c8df944714564be033341",
+      "file_saved_utc": "2026-12-04T23:33:02.898409+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "SOXL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXL?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SOXL.json",
+      "sha256": "51930640b8146cb9db1951cf850798b6a5ca99fe99076beb17abb09dbc9603ab",
+      "file_saved_utc": "2026-12-04T23:33:01.599265+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "SOXS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXS?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SOXS.json",
+      "sha256": "b6a4660c49cb3d8d4d87975078de03646f60bcbb19c6deab6e078fd0023db574",
+      "file_saved_utc": "2026-12-04T23:33:01.845064+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1772721000": {
+          "date": 1772721000,
+          "numerator": 1.0,
+          "denominator": 20.0,
+          "splitRatio": "1:20"
+        },
+        "1784122200": {
+          "date": 1784122200,
+          "numerator": 1.0,
+          "denominator": 10.0,
+          "splitRatio": "1:10"
+        }
+      }
+    },
+    {
+      "symbol": "SOXX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SOXX.json",
+      "sha256": "6c7cf98d58af5db97a8924d09e90c078b42cb730b4bdbd106dd1328a9ff9af04",
+      "file_saved_utc": "2026-12-04T23:33:00.705404+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1793889000": {
+          "date": 1793889000,
+          "numerator": 3.0,
+          "denominator": 1.0,
+          "splitRatio": "3:1"
+        }
+      }
+    },
+    {
+      "symbol": "SPCX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SPCX.json",
+      "sha256": "14d2cf21021bf1ac9ee50877e28e72563a2551cd513cebf1dc9308d9ae7688b5",
+      "file_saved_utc": "2026-12-04T23:33:03.886836+00:00",
+      "first_session": "2026-06-12",
+      "last_session": "2026-12-04",
+      "bars": 122,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "SPMO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPMO?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "SPMO.json",
+      "sha256": "571ae45ac6f82aba83778db4c238d2b272f257fe28cf5c119d598085ac90901e",
+      "file_saved_utc": "2026-12-04T23:33:00.685040+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "TEM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TEM?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "TEM.json",
+      "sha256": "30f5b824deabcac6f7b9ed054397b3eec32b85a0187a901089d34d2aa2d047a1",
+      "file_saved_utc": "2026-12-04T23:33:03.860601+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "TSLA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "TSLA.json",
+      "sha256": "1d5c5a4e71ec180647c1448fa87172b388ba4c5d459da75629beecdf5205bd55",
+      "file_saved_utc": "2026-12-04T23:33:04.112337+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "TTWO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TTWO?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "TTWO.json",
+      "sha256": "5ab9ca3ac6a60b96c73e4b8cdbebe3deac2a1895650a98d63bb6af254ec426bb",
+      "file_saved_utc": "2026-12-04T23:33:04.252849+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "VGT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VGT?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "VGT.json",
+      "sha256": "4d7d6e5292b2bb4d51d819bf42ba9dea6530f20b71ee776db63a68eea6c360f1",
+      "file_saved_utc": "2026-12-04T23:33:00.691322+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1776778200": {
+          "date": 1776778200,
+          "numerator": 8.0,
+          "denominator": 1.0,
+          "splitRatio": "8:1"
+        }
+      }
+    },
+    {
+      "symbol": "VOO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VOO?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "VOO.json",
+      "sha256": "802d7ce091e945cd680a7e3d098218ac1869c891844dedaf52236c4e4b00e8bb",
+      "file_saved_utc": "2026-12-04T23:33:00.169927+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "XLB",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLB?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLB.json",
+      "sha256": "b44524070140d30ddfd662196e05e2ed056300de33a8ea91e97d06276bdfee1a",
+      "file_saved_utc": "2026-12-04T23:33:05.401695+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1764945000": {
+          "date": 1764945000,
+          "numerator": 2.0,
+          "denominator": 1.0,
+          "splitRatio": "2:1"
+        }
+      }
+    },
+    {
+      "symbol": "XLC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLC?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLC.json",
+      "sha256": "006c73456f49c958b65dc787323a81ae18269144b5e2b0d670372abb9575f4a1",
+      "file_saved_utc": "2026-12-04T23:33:04.622178+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "XLE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLE.json",
+      "sha256": "6ec122cf2723e4c05888fb0d1cd12f3ccac04a6ee15198b38a4a045294d64109",
+      "file_saved_utc": "2026-12-04T23:33:05.180782+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1764945000": {
+          "date": 1764945000,
+          "numerator": 2.0,
+          "denominator": 1.0,
+          "splitRatio": "2:1"
+        }
+      }
+    },
+    {
+      "symbol": "XLF",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLF.json",
+      "sha256": "1c50b5b7f5e941d1ee9f51decc88af5f4f2eb6e41469951d2d7b692e6817eac7",
+      "file_saved_utc": "2026-12-04T23:33:05.001667+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "XLI",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLI.json",
+      "sha256": "47be3e4bee85fda82ebe954a988e5c7718941cc82efcfeb53057cecc73b0eba1",
+      "file_saved_utc": "2026-12-04T23:33:05.037246+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "XLK",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLK.json",
+      "sha256": "521656e1d21870822723159057bd6d1b813e79d77acf07050c718da316343626",
+      "file_saved_utc": "2026-12-04T23:33:04.493316+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1764945000": {
+          "date": 1764945000,
+          "numerator": 2.0,
+          "denominator": 1.0,
+          "splitRatio": "2:1"
+        }
+      }
+    },
+    {
+      "symbol": "XLP",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLP.json",
+      "sha256": "c154b2c64dd4f88facc59caa99d83e8622c27a69d41844efdee755499f072a3b",
+      "file_saved_utc": "2026-12-04T23:33:04.792349+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "XLRE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLRE?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLRE.json",
+      "sha256": "5aa87c5c364a60aeade6b32231cb7d7a879c602cced02d8a8f2f52e570576b58",
+      "file_saved_utc": "2026-12-04T23:33:05.414271+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "XLU",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLU.json",
+      "sha256": "4726b37bf1fa7be34d10db3755a37c39a3fc8feadce9bbdb278e3b62fa5b0dfa",
+      "file_saved_utc": "2026-12-04T23:33:05.268951+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1764945000": {
+          "date": 1764945000,
+          "numerator": 2.0,
+          "denominator": 1.0,
+          "splitRatio": "2:1"
+        }
+      }
+    },
+    {
+      "symbol": "XLV",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLV.json",
+      "sha256": "373c579969bf2059210c2c85c4208d80ba50632fbed66ad57a36f14e4c0b982a",
+      "file_saved_utc": "2026-12-04T23:33:04.881591+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "XLY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "XLY.json",
+      "sha256": "b2f2ed3647b63947f8af4818e375e34e8114e12da3ae6b3cc89e28279b8d5818",
+      "file_saved_utc": "2026-12-04T23:33:04.646086+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {
+        "1764945000": {
+          "date": 1764945000,
+          "numerator": 2.0,
+          "denominator": 1.0,
+          "splitRatio": "2:1"
+        }
+      }
+    },
+    {
+      "symbol": "^GSPC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "index_GSPC.json",
+      "sha256": "d606fba50613c399971d422656a004af768e387643c21ec3150dbb536a0cd46b",
+      "file_saved_utc": "2026-12-04T23:33:05.626569+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "^IXIC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "index_IXIC.json",
+      "sha256": "9cb97129d40b06a050cb797d6ce6b2b81f07f77e2d838164d8ee817276af9c1c",
+      "file_saved_utc": "2026-12-04T23:33:05.748398+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "^NDX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "index_NDX.json",
+      "sha256": "12b6be24679b05dcb7b9fdd42e02f3b301bf92187463b37955d08b2a9fe12b6d",
+      "file_saved_utc": "2026-12-04T23:33:05.778813+00:00",
+      "first_session": "2024-12-05",
+      "last_session": "2026-12-04",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "^VIX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "index_VIX.json",
+      "sha256": "d908a85ae894b8dcb291bc00dd8ad7a8f3ad4e7a717c3558d8b949ec29e36b23",
+      "file_saved_utc": "2026-12-04T23:33:05.927063+00:00",
+      "first_session": "2024-12-04",
+      "last_session": "2026-12-04",
+      "bars": 505,
+      "currency": "USD",
+      "splits": {}
+    }
+  ],
+  "errors": [
+    {
+      "symbol": "XSW",
+      "error": "XSW: inconsistent OHLC"
+    },
+    {
+      "symbol": "GLOB",
+      "error": "GLOB: inconsistent OHLC"
+    }
+  ]
+}

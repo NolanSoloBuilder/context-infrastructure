@@ -1,9 +1,9 @@
 {
   "version": 1,
   "automation_id": "automation-3",
-  "last_checked_session": "2026-12-03",
-  "report_date_beijing": "2026-12-04",
-  "updated_at_utc": "2026-12-03T23:36:59.810043+00:00",
+  "last_checked_session": "2026-12-10",
+  "report_date_beijing": "2026-12-11",
+  "updated_at_utc": "2026-12-10T23:30:52.978307+00:00",
   "basis": {
     "window": "(session - 364 calendar days, session]",
     "high": "intraday high in split-adjusted Yahoo OHLC series",
@@ -23,69 +23,71 @@
   "symbols": {
     "QQQM": {
       "provider_symbol": "QQQM",
-      "last_checked_session": "2026-12-03",
-      "close_usd": 276.83,
+      "last_checked_session": "2026-12-10",
+      "close_usd": 260.51,
       "high_52w_usd": 314.11,
       "high_date": "2026-10-06",
-      "drawdown_pct": 11.868453726401585,
-      "stage": "below_13",
-      "stage_since_session": "2026-12-01",
+      "drawdown_pct": 17.064085829804853,
+      "stage": "at_or_above_15",
+      "stage_since_session": "2026-12-10",
       "first_recorded_session": "2026-10-23",
-      "last_highlight_report_date": "2026-11-20",
+      "last_highlight_report_date": "2026-12-11",
       "level_15_usd": 266.99,
       "level_25_usd": 235.58,
-      "gap_to_15_percentage_points": 3.131546273598415,
-      "price_change_to_15_pct": -3.553263735866774,
-      "previous_stage": "below_13",
-      "new_highlight": false,
+      "gap_to_15_percentage_points": -2.064085829804853,
+      "price_change_to_15_pct": 2.488772024106556,
+      "previous_stage": "near_15",
+      "new_highlight": true,
       "initialization_note": "First recorded valid session; below near-entry range. No historical crossing is inferred.",
-      "verification_note": "12月3日Yahoo与StockScan收盘一致；QQQM高点差0.01美元，档位一致。",
+      "verification_note": "Yahoo与Market Chameleon收盘260.51相同；ChartExchange高点314.12相差0.01美元，10月6日且同处15%档。",
       "historical_highlight_reason": "retrospective confirmation of11/5 crossing, current11/6 return to near_15",
       "historical_previous_verified_market_stage": "at_or_above_15",
       "stage_since_precision": "12/01 Stock Analysis cross-check of regular close 275.85, then 12/02 Yahoo/StockScan."
     },
     "VOO": {
       "provider_symbol": "VOO",
-      "last_checked_session": "2026-12-03",
-      "close_usd": 679.48,
+      "last_checked_session": "2026-12-10",
+      "close_usd": 646.73,
       "high_52w_usd": 718.47,
       "high_date": "2026-10-06",
-      "drawdown_pct": 5.426809748493322,
+      "drawdown_pct": 9.98510724177767,
       "stage": "below_13",
       "stage_since_session": "2026-10-23",
       "first_recorded_session": "2026-10-23",
       "last_highlight_report_date": null,
       "level_15_usd": 610.7,
       "level_25_usd": 538.85,
-      "gap_to_15_percentage_points": 9.573190251506677,
-      "price_change_to_15_pct": -10.122520162477178,
+      "gap_to_15_percentage_points": 5.014892758222331,
+      "price_change_to_15_pct": -5.5711811729779015,
       "previous_stage": "below_13",
       "new_highlight": false,
       "initialization_note": "First recorded valid session; below near-entry range. No historical crossing is inferred.",
-      "verification_note": "12月3日Yahoo与StockScan收盘一致；QQQM高点差0.01美元，档位一致。"
+      "verification_note": "Yahoo与Google Finance、Investing.com收盘646.73一致，高点718.47一致。"
     },
     "BRK.B": {
       "provider_symbol": "BRK-B",
-      "last_checked_session": "2026-12-03",
-      "close_usd": 574.46,
+      "last_checked_session": "2026-12-10",
+      "close_usd": 563.55,
       "high_52w_usd": 596.92,
       "high_date": "2026-11-12",
-      "drawdown_pct": 3.762648261073498,
+      "drawdown_pct": 5.590363867854986,
       "stage": "below_13",
       "stage_since_session": "2026-10-23",
       "first_recorded_session": "2026-10-23",
       "last_highlight_report_date": null,
       "level_15_usd": 507.38,
       "level_25_usd": 447.69,
-      "gap_to_15_percentage_points": 11.237351738926503,
-      "price_change_to_15_pct": -11.676705079552985,
+      "gap_to_15_percentage_points": 9.409636132145014,
+      "price_change_to_15_pct": -9.966817496229263,
       "previous_stage": "below_13",
       "new_highlight": false,
       "initialization_note": "First recorded valid session; below near-entry range. No historical crossing is inferred.",
-      "verification_note": "12月3日Yahoo与StockScan收盘一致；QQQM高点差0.01美元，档位一致。"
+      "verification_note": "Yahoo与FinancialContent正式常规收盘563.55一致，高点596.92一致。"
     }
   },
-  "highlighted_symbols": [],
+  "highlighted_symbols": [
+    "QQQM"
+  ],
   "retired_symbols": {
     "QQQ": {
       "retired_report_date_beijing": "2026-10-30",
@@ -171,12 +173,16 @@
   },
   "reported_event_ids": [
     "QQQM:2026-11-05:15:retrospective-confirmation",
-    "2026-11-19:QQQM:at_or_above_15"
+    "2026-11-19:QQQM:at_or_above_15",
+    "2026-12-04:QQQM:near_15",
+    "2026-12-07:QQQM:at_or_above_15",
+    "2026-12-08:QQQM:near_15",
+    "2026-12-10:QQQM:at_or_above_15"
   ],
   "publication": {
     "status": "succeeded",
-    "version": 45,
-    "date_beijing": "2026-12-04",
-    "market_session": "2026-12-03"
+    "worker_version_id": "74254323-29fc-437c-a75d-a0cf4950d37c",
+    "date_beijing": "2026-12-11",
+    "market_session": "2026-12-10"
   }
 }

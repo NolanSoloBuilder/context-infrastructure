@@ -1,6 +1,12 @@
 # 在线美股观察台
 
-固定地址：https://nolan-market-watch.choice-calf-0415.chatgpt.site
+固定地址：https://usmarket.forgepane.com/
+
+2026-12-07 按 A 股观察的固定域名交付方式切换到 ForgePane。生产发布与每日维护见 `adhoc_jobs/us_market_site/README.md`，部署及线上回读记录见 [ForgePane 切换回执](forgepane_2026-12-07.json)。
+
+## 原 ChatGPT Sites 发布记录
+
+旧平台地址：https://nolan-market-watch.choice-calf-0415.chatgpt.site
 
 用户2026-10-30最终明确要求无需鉴权、知道链接即可访问，已从owner-private改public。不操作用户OpenAI登录或账号设置。
 

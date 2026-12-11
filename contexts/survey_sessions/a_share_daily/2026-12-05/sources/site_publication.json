@@ -1,0 +1,40 @@
+{
+  "project_id": "appgprj_6ae7f4bd52b88191aedf8724e1c3c90f",
+  "version_id": "appgprj_6ae7f4bd52b88191aedf8724e1c3c90f~appgver_9c84935cccf481918b201b266d595b47",
+  "deployment_id": "appgdep_6b1363f567388191997e74e5ecbcd08a",
+  "status": "succeeded",
+  "version_number": 47,
+  "source_commit": "0040474af84c3ef5a5c2565a25690da8acd1ddd7",
+  "archive": "/tmp/a-share-daily-2026-12-05.tar.gz",
+  "archive_content_hash": "sha256:1a4dcbede6dec7d87081d4290dc44ee6233e74ee3990c83cd1f94a370704649c",
+  "fixed_reader_url": "https://ashare.forgepane.com/",
+  "report_date": "2026-12-05",
+  "audience": "public",
+  "overall_star": 5,
+  "overall_star_display": "5.0星",
+  "valuation_issue": "3029",
+  "valuation_asof": "2026-12-04",
+  "valuation_count": 51,
+  "valuation_counts": {
+    "低估": 24,
+    "正常": 27,
+    "高估": 0
+  },
+  "valuation_carried_forward": false,
+  "review": {
+    "base": {
+      "valuation": 51,
+      "price_trend_cards": 14,
+      "mobile_viewports": 14
+    },
+    "publication": {
+      "valuation": 51,
+      "price_trend_cards": 24,
+      "mobile_viewports": 14
+    },
+    "check_mobile_static_chart_present": false,
+    "valuation_image_and_trend_modals": "check_trends passed"
+  },
+  "readback_evidence": "2026-12-05/sources/site_readback.json",
+  "readback_method": "匿名 HTTPS 核对首页、report-meta.json 发布日期、内容版本和正文哈希"
+}

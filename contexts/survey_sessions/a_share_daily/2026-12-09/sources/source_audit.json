@@ -1,0 +1,52 @@
+{
+  "asof": "2026-12-08",
+  "issue": "3031",
+  "published_at": "2026-12-08T21:47:00+08:00",
+  "article": "https://www.sina.cn/news/detail/5373969601135480.html",
+  "original_image": "https://wx1.sinaimg.cn/large/0063nN1zly1ijtsznhz51j30hc1co1i4.jpg",
+  "sha256": "c2188c1c543da0fdaa69415888e7b61f02ad2f9aec317c0ea9bc413ea305a1da",
+  "counts": {
+    "低估": 24,
+    "正常": 27,
+    "高估": 0
+  },
+  "classification_changes": [
+    {
+      "name": "纳斯达克100",
+      "previous": "正常",
+      "current": "低估"
+    },
+    {
+      "name": "中证1000",
+      "previous": "低估",
+      "current": "正常"
+    }
+  ],
+  "scope": "12月8日常规估值原图全部指数，12月7日养老专题和账户长图分列",
+  "excluded_attachments": [
+    {
+      "file": "lsd_3031_attachment_2.jpg",
+      "type": "作者养老账户长图"
+    },
+    {
+      "file": "lsd_3031_attachment_3.jpg",
+      "type": "养老指数估值",
+      "image_asof": "2026-12-07"
+    }
+  ],
+  "report_date": "2026-12-09",
+  "cutoff": "2026-12-09T09:00:00+08:00",
+  "latest_visible_issue": 3031,
+  "listing_url": "https://www.sina.cn/media/5546795997",
+  "source_url": "https://www.sina.cn/news/detail/5373969601135480.html",
+  "image_asof": "2026-12-08",
+  "image_sha256": "c2188c1c543da0fdaa69415888e7b61f02ad2f9aec317c0ea9bc413ea305a1da",
+  "overall_star": 4.9,
+  "previous_valid": {
+    "asof": "2026-12-07",
+    "issue": 3030,
+    "overall_star": 5.0
+  },
+  "body_archive_sha256": "5118fd5c588f8841fb89d9e7ad5019595925954df2668ac655a5fe2289c0ce97",
+  "carried_forward_valuation": false
+}

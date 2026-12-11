@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-06T23:37:24.087908+00:00",
+  "report_date": "2026-12-07",
+  "market_session": "2026-12-04",
+  "version": 49,
+  "homepage_verified": true,
+  "quotes": {
+    "2026-12-04": 46
+  },
+  "archive": [
+    {
+      "id": "2026-12-04",
+      "captured_at_utc": "2026-12-05T23:38:16.622Z",
+      "archived_at_utc": "2026-12-04T23:36:44.550Z",
+      "regular_session": "2026-12-04",
+      "archive_basis": "us_regular_session",
+      "source": "refresh",
+      "status": "complete"
+    }
+  ],
+  "market_refresh_requested": false,
+  "latest_cloud_refresh": "2026-12-05T23:38:16.622Z"
+}

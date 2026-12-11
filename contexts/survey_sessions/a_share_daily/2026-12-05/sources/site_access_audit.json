@@ -1,0 +1,45 @@
+{
+  "check_date": "2026-12-05",
+  "scope": "周末版发布前的访问排查，未在用户报错的设备和网络取证。",
+  "fixed_url": "https://ashare.forgepane.com/",
+  "backup_url": "https://a-share.forgepane.com/",
+  "sites": {
+    "audience": "public",
+    "live_version": 46,
+    "both_custom_domains": "active",
+    "both_certificates": "active"
+  },
+  "fixed": {
+    "anonymous_home_http": 200,
+    "anonymous_meta_http": 200,
+    "report_date": "2026-12-04",
+    "revision": "7d65ed24c45b1db1ad864a4ef1a8c5e6c13420b73531a0371be0f8bd1990bdf9",
+    "browser_rendered_report": true,
+    "tested_ipv4_edges": [
+      "172.67.218.212",
+      "104.21.53.208"
+    ],
+    "sample_ray": "a64f212eaa54a70e-SIN"
+  },
+  "backup": {
+    "anonymous_home_http": 200,
+    "anonymous_meta_http": 200,
+    "revision": "7d65ed24c45b1db1ad864a4ef1a8c5e6c13420b73531a0371be0f8bd1990bdf9"
+  },
+  "legacy_platform": {
+    "url": "https://nolan-a-share-daily.choice-calf-0415.chatgpt.site/",
+    "observed": "连接重置和证书校验失败，匿名请求未取得正文"
+  },
+  "user_client": "需要出错端完整地址与浏览器报错，若有 Cloudflare Ray ID 一并核对。",
+  "after_publication": {
+    "version": 47,
+    "fixed_home_http": 200,
+    "fixed_meta_http": 200,
+    "backup_home_http": 200,
+    "backup_meta_http": 200,
+    "report_date": "2026-12-05",
+    "revision": "c1dde7c8af66bd5c803b9cbd422e570462d5bce272ed4d2eb8795ed1d0298c29",
+    "both_domains_same_revision": true,
+    "fixed_body_matches_build": true
+  }
+}

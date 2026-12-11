@@ -1,0 +1,59 @@
+{
+  "domain": "https://usmarket.forgepane.com/",
+  "worker": "forgepane-us-market",
+  "version_id": "c3683a52-065b-4781-a40d-017804f15b73",
+  "verified_at_utc": "2026-12-07T03:07:17.783201+00:00",
+  "anonymous_status": {
+    "home": 200,
+    "state": 200,
+    "history": 200,
+    "old": 200,
+    "latestsnapshot": 200,
+    "mid": 200,
+    "status": 200,
+    "health": 200
+  },
+  "report_date": "2026-12-07",
+  "us_regular_session": "2026-12-04",
+  "watchlist_count": 46,
+  "historical_sessions": [
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-11-27",
+    "2026-11-25",
+    "2026-11-24",
+    "2026-11-23",
+    "2026-11-20",
+    "2026-11-19",
+    "2026-11-17",
+    "2026-11-13",
+    "2026-11-12",
+    "2026-11-11",
+    "2026-11-10",
+    "2026-11-09",
+    "2026-11-06",
+    "2026-11-05",
+    "2026-11-04",
+    "2026-11-03",
+    "2026-11-02",
+    "2026-10-30"
+  ],
+  "history_readback_samples": [
+    "2026-10-30",
+    "2026-11-23",
+    "2026-12-04"
+  ],
+  "refresh": {
+    "status": "complete",
+    "completed": 46,
+    "total": 46,
+    "finished_at_utc": "2026-12-07T03:06:27.950Z"
+  },
+  "automation": {
+    "id": "automation-3",
+    "time_beijing": "07:30",
+    "status": "ACTIVE"
+  },
+  "local_network": "Public DNS and strict TLS verified. System resolver was still returning a cached NXDOMAIN during cutover."
+}

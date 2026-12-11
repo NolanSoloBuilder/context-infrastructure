@@ -1,0 +1,100 @@
+{
+  "collected_at": "2026-12-07T23:34:53.714837+00:00",
+  "feeds": [
+    {
+      "community": "investing",
+      "window": "new",
+      "url": "https://www.reddit.com/r/investing/new/.rss",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "investing",
+      "window": "top",
+      "url": "https://www.reddit.com/r/investing/top/.rss?t=day",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "stocks",
+      "window": "new",
+      "url": "https://www.reddit.com/r/stocks/new/.rss",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "stocks",
+      "window": "top",
+      "url": "https://www.reddit.com/r/stocks/top/.rss?t=day",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "SecurityAnalysis",
+      "window": "new",
+      "url": "https://www.reddit.com/r/SecurityAnalysis/new/.rss",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "SecurityAnalysis",
+      "window": "top",
+      "url": "https://www.reddit.com/r/SecurityAnalysis/top/.rss?t=day",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "ValueInvesting",
+      "window": "new",
+      "url": "https://www.reddit.com/r/ValueInvesting/new/.rss",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "ValueInvesting",
+      "window": "top",
+      "url": "https://www.reddit.com/r/ValueInvesting/top/.rss?t=day",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "Bogleheads",
+      "window": "new",
+      "url": "https://www.reddit.com/r/Bogleheads/new/.rss",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "Bogleheads",
+      "window": "top",
+      "url": "https://www.reddit.com/r/Bogleheads/top/.rss?t=day",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "ETFs",
+      "window": "new",
+      "url": "https://www.reddit.com/r/ETFs/new/.rss",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "community": "ETFs",
+      "window": "top",
+      "url": "https://www.reddit.com/r/ETFs/top/.rss?t=day",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    }
+  ],
+  "selected": [],
+  "partial_web_read": {
+    "scope": "six community New/Top pages, many cached; original and partial comments opened",
+    "post_id": "1yf19jz",
+    "community": "stocks",
+    "post_date_label": "2026-12-07",
+    "post_time_verified": false,
+    "event_date": "2026-12-07",
+    "url": "https://www.reddit.com/r/stocks/comments/1yf19jz/rstocks_daily_discussion_monday_dec_07_2026/",
+    "claim": "Tesla and SpaceX ended merger talks",
+    "verification": "https://ir.tesla.com/_flysystem/s3/sec/000162828026077532/tsla-20261207-gen.pdf",
+    "status": "event confirmed independently; post not selected"
+  },
+  "finews": {
+    "url": "https://finews.fyi/2026-12-07",
+    "visible_report": "2026-12-07",
+    "visible_update": "2026-12-07T23:33:35Z",
+    "scope": "closing overview and Nvidia/Tesla sections",
+    "primary_verification": [
+      "NVIDIA SEC NT 10-Q",
+      "Tesla 8-K"
+    ]
+  }
+}
