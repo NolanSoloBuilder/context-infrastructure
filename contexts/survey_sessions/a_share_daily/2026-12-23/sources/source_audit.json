@@ -1,0 +1,39 @@
+{
+  "asof": "2026-12-22",
+  "issue": "3041",
+  "article": "https://www.sina.cn/news/detail/5379044866523413.html",
+  "original_image": "https://wx2.sinaimg.cn/large/0063nN1zly1ika470i95gj30gc1ai1fq.jpg",
+  "counts": {
+    "低估": 24,
+    "正常": 27,
+    "高估": 0
+  },
+  "classification_changes_vs_last_full_table": [
+    {
+      "name": "中证1000",
+      "before": "正常",
+      "after": "低估"
+    }
+  ],
+  "classification_comparison_asof": "2026-12-18",
+  "scope": "2026年12月22日常规估值原图全部指数；十年期国债参考单列，12月21日养老表单独归档。",
+  "image_asof": "2026-12-22",
+  "overall_star": 5.0,
+  "latest_visible_issue": 3041,
+  "source_url": "https://www.sina.cn/news/detail/5379044866523413.html",
+  "image_sha256": "55c81f4f981ade4ef04095e4e453ee74b99c493d3d89982ea71c06cf0c97bc53",
+  "body_archive_sha256": "d0c8034e35d51433ffef6f8b186b95b80e4b227a27cba858c9f084fc29741532",
+  "previous_valid": {
+    "asof": "2026-12-21",
+    "issue": 3040,
+    "overall_star": 4.9,
+    "source_url": "https://www.sina.cn/news/detail/5378681822515406.html",
+    "sha256": "66807d531fb06db9b9fca13b06641452856e12ba88b16f9b3b6ad0acc82b21d3"
+  },
+  "carried_forward_valuation": false,
+  "listing_url": "https://www.sina.cn/media/5546795997",
+  "published_at": "2026-12-22T21:54:00+08:00",
+  "report_date": "2026-12-23",
+  "cutoff": "2026-12-23T09:00:00+08:00",
+  "new_issue_verified": true
+}

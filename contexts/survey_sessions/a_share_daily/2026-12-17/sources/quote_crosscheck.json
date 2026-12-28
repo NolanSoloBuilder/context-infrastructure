@@ -1,0 +1,119 @@
+{
+  "asof": "2026-12-16",
+  "indexes": {
+    "000001": {
+      "close": 3622.14,
+      "previous_close": 3627.56,
+      "daily_pct": -0.14941172578814,
+      "tencent_time": "20261216161427",
+      "finews": {
+        "symbol": "000001.SH",
+        "name": "上证指数",
+        "value": 3622.14,
+        "change": -5.42,
+        "changePercent": -0.15
+      }
+    },
+    "000016": {
+      "close": 2777.63,
+      "previous_close": 2777.92,
+      "daily_pct": -0.010439465499367806,
+      "tencent_time": "20261216161427",
+      "finews": null,
+      "independent_price_url": "https://summary.jrj.com.cn/stock/sh/000016"
+    },
+    "000300": {
+      "close": 3995.2,
+      "previous_close": 3991.33,
+      "daily_pct": 0.0969601611492843,
+      "tencent_time": "20261216161409",
+      "finews": {
+        "symbol": "000300.SH",
+        "name": "沪深 300",
+        "value": 3995.2,
+        "change": 3.87,
+        "changePercent": 0.1
+      }
+    },
+    "000688": {
+      "close": 1343.79,
+      "previous_close": 1343.8,
+      "daily_pct": -0.0007441583569023358,
+      "tencent_time": "20261216161409",
+      "finews": {
+        "symbol": "000688.SH",
+        "name": "科创 50",
+        "value": 1343.79,
+        "change": -0.01,
+        "changePercent": 0
+      }
+    }
+  },
+  "etfs": {
+    "510050": {
+      "close": 2.846,
+      "previous_close": 2.846,
+      "daily_pct": 0.0,
+      "tencent_time": "20261216161453",
+      "finews": null,
+      "independent_price_url": "https://summary.jrj.com.cn/stock/sh/510050",
+      "nav": 2.8483,
+      "prior_nav": 2.8477,
+      "nav_daily_pct": 0.021,
+      "market_premium_pct": -0.08074992100550737,
+      "nav_source": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510050",
+      "nav_crosscheck": "https://q.fund.sohu.com/510050/index.shtml?code=510050"
+    },
+    "510300": {
+      "close": 4.071,
+      "previous_close": 4.065,
+      "daily_pct": 0.14760147601473594,
+      "tencent_time": "20261216161447",
+      "finews": {
+        "symbol": "510300.SH",
+        "name": "沪深 300 ETF",
+        "value": 4.07,
+        "change": 0.005,
+        "changePercent": 0.12
+      },
+      "finews_discrepancy": {
+        "close": 4.07,
+        "daily_pct": 0.12,
+        "selected": "verified Tencent/JRJ"
+      },
+      "independent_price_url": "https://summary.jrj.com.cn/stock/sh/510300",
+      "nav": 4.0711,
+      "prior_nav": 4.0666,
+      "nav_daily_pct": 0.111,
+      "market_premium_pct": -0.0024563385817244487,
+      "nav_source": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_crosscheck": "https://q.fund.sohu.com/510300/index.shtml?code=510300"
+    },
+    "588000": {
+      "close": 1.419,
+      "previous_close": 1.42,
+      "daily_pct": -0.07042253521125641,
+      "tencent_time": "20261216161459",
+      "finews": {
+        "symbol": "588000.SH",
+        "name": "科创 50 ETF",
+        "value": 1.42,
+        "change": 0,
+        "changePercent": 0
+      },
+      "finews_discrepancy": {
+        "close": 1.42,
+        "daily_pct": 0,
+        "selected": "verified Tencent/JRJ"
+      },
+      "independent_price_url": "https://summary.jrj.com.cn/stock/sh/588000",
+      "nav": 1.4199,
+      "prior_nav": 1.4206,
+      "nav_daily_pct": -0.049,
+      "market_premium_pct": -0.06338474540460437,
+      "nav_source": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=588000",
+      "nav_crosscheck": "https://q.fund.sohu.com/588000/index.shtml?code=588000"
+    }
+  },
+  "note": "ETF收盘溢折价为同日闭市市价除以单位净值再减一。"
+}

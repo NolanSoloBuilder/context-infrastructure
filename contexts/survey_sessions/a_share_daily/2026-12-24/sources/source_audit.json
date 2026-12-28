@@ -1,0 +1,31 @@
+{
+  "published_at": "2026-12-23T21:54:00+08:00",
+  "stars": "5.0星",
+  "issue": "3042",
+  "source_url": "https://www.sina.cn/news/detail/5379407063548255.html",
+  "source_image_url": "https://wx3.sinaimg.cn/large/0063nN1zly1ikb5h5bfa6j30h21ccx3u.jpg",
+  "source_image_sha256": "a8116ad81bc2f79b6178c8552fcb9fb86f5e0aae5cd9de3ea7ec123ae6ef764c",
+  "categories": {
+    "低估": 23,
+    "正常": 28,
+    "高估": 0
+  },
+  "review": "逐项读取常规原图的日期、分区、各项指标、场内外基金代码，十年期国债单列。",
+  "transitions": [
+    {
+      "name": "深证100",
+      "before": "正常",
+      "after": "低估"
+    },
+    {
+      "name": "沪港深红利低波",
+      "before": "低估",
+      "after": "正常"
+    },
+    {
+      "name": "优选300",
+      "before": "低估",
+      "after": "正常"
+    }
+  ]
+}

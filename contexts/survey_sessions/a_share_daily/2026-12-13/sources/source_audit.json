@@ -1,0 +1,40 @@
+{
+  "asof": "2026-12-11",
+  "issue": "3034",
+  "published_at": "2026-12-11T21:46:00+08:00",
+  "article": "https://www.sina.cn/news/detail/5375056574418613.html",
+  "original_image": "https://wx2.sinaimg.cn/large/0063nN1zly1ijx9tzamlpj30h41citxk.jpg",
+  "sha256": "1f2bd8d4e6755c80785cffde70624a145d7ec2377fb0c61ce3e23493f7534247",
+  "counts": {
+    "低估": 25,
+    "正常": 26,
+    "高估": 0
+  },
+  "classification_changes": [
+    {
+      "name": "纳斯达克100",
+      "before": "正常",
+      "after": "低估"
+    }
+  ],
+  "scope": "12月11日常规估值图全部指数，十年期国债单列",
+  "intraday_author_reported_star": 5.0,
+  "cutoff_basis": "仅收盘后发布的常规整体评级判定个人观察线",
+  "report_date": "2026-12-13",
+  "cutoff": "2026-12-13T09:00:00+08:00",
+  "latest_visible_issue": 3034,
+  "listing_url": "https://www.sina.cn/media/5546795997",
+  "source_url": "https://www.sina.cn/news/detail/5375056574418613.html",
+  "image_asof": "2026-12-11",
+  "image_sha256": "1f2bd8d4e6755c80785cffde70624a145d7ec2377fb0c61ce3e23493f7534247",
+  "overall_star": 4.9,
+  "previous_valid": {
+    "asof": "2026-12-10",
+    "issue": 3033,
+    "overall_star": 4.9
+  },
+  "body_archive_sha256": "104004c74221dcd92f716984acafd1a6f77f5c58947a6aceb51f6b8a921bec8a",
+  "carried_forward_valuation": true,
+  "carried_from": "2026-12-12/valuation_all.json",
+  "new_issue_verified": false
+}

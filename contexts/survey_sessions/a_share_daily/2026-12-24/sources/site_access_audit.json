@@ -1,0 +1,192 @@
+{
+  "checked_at": "2026-12-24T09:07:39.219631+08:00",
+  "public_site": {
+    "mode": "public",
+    "domains": [
+      {
+        "hostname": "a-share.forgepane.com",
+        "status": "active",
+        "ssl": "active",
+        "provider": "active"
+      },
+      {
+        "hostname": "ashare.forgepane.com",
+        "status": "active",
+        "ssl": "active",
+        "provider": "active"
+      }
+    ],
+    "version": 63
+  },
+  "dns_answers": {
+    "ashare.forgepane.com": {
+      "A": [
+        "104.21.53.208",
+        "172.67.218.212"
+      ],
+      "AAAA": [
+        "2606:4700:3032::ac43:dad4",
+        "2606:4700:3033::6815:35d0"
+      ]
+    },
+    "a-share.forgepane.com": {
+      "A": [
+        "172.67.218.212",
+        "104.21.53.208"
+      ],
+      "AAAA": [
+        "2606:4700:3033::6815:35d0",
+        "2606:4700:3032::ac43:dad4"
+      ]
+    },
+    "nolan-a-share-daily.choice-calf-0415.chatgpt.site": {
+      "A": [
+        "104.18.22.186",
+        "104.18.23.186"
+      ],
+      "AAAA": [
+        "2606:4700::6812:17ba",
+        "2606:4700::6812:16ba"
+      ]
+    }
+  },
+  "requests": [
+    {
+      "url": "https://ashare.forgepane.com/",
+      "options": [],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "172.67.218.212",
+      "seconds": 3.240717,
+      "response_sha256": "8e313eac5581d738b6a2aedd22e001acc4a4efed5d38b6d221b4d98b08a3546a",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    },
+    {
+      "url": "https://ashare.forgepane.com/report-meta.json",
+      "options": [],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "172.67.218.212",
+      "seconds": 0.554263,
+      "response_sha256": "73b00693df27dbfcbffed32f8b6333847714891bd8fa3bb89af67f2b3b771625",
+      "report_date": "2026-12-24",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    },
+    {
+      "url": "https://a-share.forgepane.com/",
+      "options": [],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "104.21.53.208",
+      "seconds": 3.381236,
+      "response_sha256": "0b269c498056973efa96ccbf53fd7bb3b3257ebc4ab2213444e6b4a066ab0099",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    },
+    {
+      "url": "https://a-share.forgepane.com/report-meta.json",
+      "options": [],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "104.21.53.208",
+      "seconds": 0.550258,
+      "response_sha256": "73b00693df27dbfcbffed32f8b6333847714891bd8fa3bb89af67f2b3b771625",
+      "report_date": "2026-12-24",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    },
+    {
+      "url": "https://nolan-a-share-daily.choice-calf-0415.chatgpt.site/",
+      "options": [],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "104.18.22.186",
+      "seconds": 2.680875,
+      "response_sha256": "1717c4ac52fd4b28934c4a96fea11c6bfdfee7af4c1a00ebf285d309759efd83",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    },
+    {
+      "url": "https://nolan-a-share-daily.choice-calf-0415.chatgpt.site/report-meta.json",
+      "options": [],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "104.18.23.186",
+      "seconds": 0.234173,
+      "response_sha256": "73b00693df27dbfcbffed32f8b6333847714891bd8fa3bb89af67f2b3b771625",
+      "report_date": "2026-12-24",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    },
+    {
+      "url": "https://ashare.forgepane.com/report-meta.json",
+      "options": [
+        "--resolve",
+        "ashare.forgepane.com:443:104.21.53.208"
+      ],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "104.21.53.208",
+      "seconds": 0.237009,
+      "response_sha256": "73b00693df27dbfcbffed32f8b6333847714891bd8fa3bb89af67f2b3b771625",
+      "report_date": "2026-12-24",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    },
+    {
+      "url": "https://ashare.forgepane.com/report-meta.json",
+      "options": [
+        "--resolve",
+        "ashare.forgepane.com:443:172.67.218.212"
+      ],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "172.67.218.212",
+      "seconds": 0.261395,
+      "response_sha256": "73b00693df27dbfcbffed32f8b6333847714891bd8fa3bb89af67f2b3b771625",
+      "report_date": "2026-12-24",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    },
+    {
+      "url": "https://ashare.forgepane.com/report-meta.json",
+      "options": [
+        "-6"
+      ],
+      "curl_exit": 0,
+      "http_code": "200",
+      "http_version": "2",
+      "ssl_verify_result": "0",
+      "remote_ip": "::ffff:172.67.218.212",
+      "seconds": 0.306585,
+      "response_sha256": "73b00693df27dbfcbffed32f8b6333847714891bd8fa3bb89af67f2b3b771625",
+      "report_date": "2026-12-24",
+      "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422"
+    }
+  ],
+  "user_side_error": "用户反馈打不开，尚无失败URL、错误码和发生时间。",
+  "first_observation": {
+    "fixed_homepage_http": 200,
+    "fixed_metadata_http": 200,
+    "fixed_report_date": "2026-12-23",
+    "old_platform_report_meta": "curl (35) connection reset; later checks 200"
+  },
+  "browser": {
+    "url": "https://ashare.forgepane.com/",
+    "title": "A股观察 · 2026-12-24",
+    "valuation_rows": 51,
+    "content_revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422",
+    "new_session": true
+  },
+  "native_ipv6_verified": false
+}

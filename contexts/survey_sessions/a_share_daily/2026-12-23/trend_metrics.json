@@ -1,0 +1,38 @@
+{
+  "sh000001": {
+    "name": "上证指数",
+    "asof": "2026-12-22",
+    "close": 3603.06,
+    "ma60": 3672.9093333333335,
+    "gap_pct": -1.901744012557538,
+    "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000001,day,,,80,qfq",
+    "method": "最近60个交易日指数收盘算术平均"
+  },
+  "sh000016": {
+    "name": "上证50",
+    "asof": "2026-12-22",
+    "close": 2765.18,
+    "ma60": 2790.336666666667,
+    "gap_pct": -0.9015638495235567,
+    "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000016,day,,,80,qfq",
+    "method": "最近60个交易日指数收盘算术平均"
+  },
+  "sh000300": {
+    "name": "沪深300",
+    "asof": "2026-12-22",
+    "close": 3956.55,
+    "ma60": 4093.4148333333337,
+    "gap_pct": -3.3435368489609485,
+    "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300,day,,,80,qfq",
+    "method": "最近60个交易日指数收盘算术平均"
+  },
+  "sh000688": {
+    "name": "科创50",
+    "asof": "2026-12-22",
+    "close": 1280.35,
+    "ma60": 1339.4473333333333,
+    "gap_pct": -4.412068460076323,
+    "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000688,day,,,80,qfq",
+    "method": "最近60个交易日指数收盘算术平均"
+  }
+}

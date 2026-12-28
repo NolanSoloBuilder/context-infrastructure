@@ -1,0 +1,500 @@
+{
+  "before_publication": {
+    "checked_at": "2026-12-16T09:06:00.219563+08:00",
+    "checks": [
+      {
+        "host": "ashare.forgepane.com",
+        "test": "default",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.236520",
+            "ray": "a6a9c8580cdff93c-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "104.21.53.208",
+            "seconds": "0.270306",
+            "ray": "a6a9c85ffe7bf9e6-SIN"
+          }
+        },
+        "html_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "report_date": "2026-12-15",
+        "meta_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "matches": true
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ipv4",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.423992",
+            "ray": "a6a9c8580e873e62-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.248660",
+            "ray": "a6a9c8610aba7b65-SIN"
+          }
+        },
+        "html_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "report_date": "2026-12-15",
+        "meta_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "matches": true
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ipv6",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "::ffff:172.67.218.212",
+            "seconds": "1.478736",
+            "ray": "a6a9c8580f9c2c14-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "::ffff:172.67.218.212",
+            "seconds": "0.296087",
+            "ray": "a6a9c8617c0e9fbb-SIN"
+          }
+        },
+        "html_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "report_date": "2026-12-15",
+        "meta_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "matches": true
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ios_safari_user_agent",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.623033",
+            "ray": "a6a9c861dd5c9f91-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.252887",
+            "ray": "a6a9c86c49ac2f2a-SIN"
+          }
+        },
+        "html_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "report_date": "2026-12-15",
+        "meta_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "matches": true
+      },
+      {
+        "host": "a-share.forgepane.com",
+        "test": "default",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.885000",
+            "ray": "a6a9c862dc0ece6d-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.265551",
+            "ray": "a6a9c86ed8cafcf3-SIN"
+          }
+        },
+        "html_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "report_date": "2026-12-15",
+        "meta_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "matches": true
+      },
+      {
+        "host": "a-share.forgepane.com",
+        "test": "ios_safari_user_agent",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.394631",
+            "ray": "a6a9c863aa3651cc-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.483465",
+            "ray": "a6a9c86c8a793d37-SIN"
+          }
+        },
+        "html_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "report_date": "2026-12-15",
+        "meta_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "matches": true
+      }
+    ]
+  },
+  "after_publication": {
+    "checked_at": "2026-12-16T09:07:46.492618+08:00",
+    "checks": [
+      {
+        "host": "ashare.forgepane.com",
+        "test": "default",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.723529",
+            "ray": "a6a9caed984b9c93-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.271352",
+            "ray": "a6a9caf88b7ffd88-SIN"
+          }
+        },
+        "html_revision": "bf093bf0fb8200b17e9bface170d43457c99ed2a7fc8b435174a7f3779259b0e",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": false
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ipv4",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "2.773155",
+            "ray": "a6a9caed9946403b-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.258850",
+            "ray": "a6a9caff2eae68b7-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ipv6",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "::ffff:172.67.218.212",
+            "seconds": "2.211099",
+            "ray": "a6a9caed9e6f6022-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "::ffff:172.67.218.212",
+            "seconds": "0.296661",
+            "ray": "a6a9cafbaf0d3e54-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ios_safari_user_agent",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.853726",
+            "ray": "a6a9cafa882bfd02-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.266691",
+            "ray": "a6a9cb001f9849f3-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "a-share.forgepane.com",
+        "test": "default",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.901883",
+            "ray": "a6a9cafdb8c0fdab-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.504171",
+            "ray": "a6a9cb03ad8f5c8a-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "a-share.forgepane.com",
+        "test": "ios_safari_user_agent",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.953612",
+            "ray": "a6a9cb00fa9b7ac6-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.252854",
+            "ray": "a6a9cb071fa7fd75-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      }
+    ]
+  },
+  "verified_after_propagation": {
+    "checked_at": "2026-12-16T09:08:21.211846+08:00",
+    "checks": [
+      {
+        "host": "ashare.forgepane.com",
+        "test": "default",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.544754",
+            "ray": "a6a9cbc81e313dbc-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.267233",
+            "ray": "a6a9cbd1edd25199-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ipv4",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.403813",
+            "ray": "a6a9cbc81d6e407f-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.240592",
+            "ray": "a6a9cbd10cdffe1a-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ipv6",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "::ffff:172.67.218.212",
+            "seconds": "1.301345",
+            "ray": "a6a9cbc81b1689bc-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "::ffff:172.67.218.212",
+            "seconds": "0.260946",
+            "ray": "a6a9cbd06ae0fd03-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "ashare.forgepane.com",
+        "test": "ios_safari_user_agent",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.826567",
+            "ray": "a6a9cbd229f7fd89-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.471444",
+            "ray": "a6a9cbd79ab41ecc-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "a-share.forgepane.com",
+        "test": "default",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.261006",
+            "ray": "a6a9cbd418a93fac-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.291264",
+            "ray": "a6a9cbdb0feaeb41-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      },
+      {
+        "host": "a-share.forgepane.com",
+        "test": "ios_safari_user_agent",
+        "requests": {
+          "/": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "1.911615",
+            "ray": "a6a9cbd3be53c6e5-SIN"
+          },
+          "/report-meta.json": {
+            "curl_status": 0,
+            "status": "200",
+            "tls": "0",
+            "remote_ip": "172.67.218.212",
+            "seconds": "0.263013",
+            "ray": "a6a9cbe00ef0fcec-SIN"
+          }
+        },
+        "html_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "report_date": "2026-12-16",
+        "meta_revision": "bca3bd55678910118a87ba71c7f13c8413f4ecd903da94cb5e3bdae0b2b20f5a",
+        "matches": true
+      }
+    ]
+  },
+  "browser": {
+    "kind": "Chrome extension",
+    "url": "https://ashare.forgepane.com/",
+    "visible_title": "A股观察 · 2026-12-16",
+    "result": "正文及估值表已渲染"
+  },
+  "native_ipv6": {
+    "result": "本机直连公开DNS AAAA地址失败，未验证真实IPv6路径",
+    "curl_minus_6": "响应端为IPv4映射地址"
+  },
+  "sites": {
+    "access_mode": "public",
+    "custom_domains_and_tls": "两个域名均为active",
+    "change": "未改域名或访问设置"
+  }
+}

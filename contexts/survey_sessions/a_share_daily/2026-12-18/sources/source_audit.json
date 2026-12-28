@@ -1,0 +1,42 @@
+{
+  "asof": "2026-12-17",
+  "issue": "3038",
+  "article": "https://www.sina.cn/news/detail/5377231913747415.html",
+  "original_image": "https://wx1.sinaimg.cn/large/0063nN1zly1ik47nsinddj30g61aaawg.jpg",
+  "counts": {
+    "低估": 23,
+    "正常": 28,
+    "高估": 0
+  },
+  "classification_changes": [
+    {
+      "name": "创业板",
+      "before": "低估",
+      "after": "正常"
+    }
+  ],
+  "scope": "2026年12月17日作者正文常规估值原图全部指数；12月16日红利专题附图不混入，十年期国债参考单列。",
+  "image_asof": "2026-12-17",
+  "overall_star": 4.9,
+  "latest_visible_issue": 3038,
+  "source_url": "https://www.sina.cn/news/detail/5377231913747415.html",
+  "image_sha256": "81422a1d233378ba515a32a9a587c2034db940221e8c6ddcb00ec7c0774686ba",
+  "body_archive_sha256": "2c378d1958ccb464cbaaf931891e3a4a534ac3c5a5f96eebeef3512522ab794a",
+  "previous_valid": {
+    "asof": "2026-12-16",
+    "issue": 3037,
+    "overall_star": 4.9
+  },
+  "carried_forward_valuation": false,
+  "listing_url": "https://www.sina.cn/media/5546795997",
+  "published_at": "2026-12-17T21:50:00+08:00",
+  "report_date": "2026-12-18",
+  "cutoff": "2026-12-18T09:00:00+08:00",
+  "new_issue_verified": true,
+  "dividend_supplement": {
+    "asof": "2026-12-16",
+    "scope": "红利专题估值与分红次数，单独归档",
+    "source_image": "sources/lsd_3038_dividend_2026-12-16.jpg",
+    "original_image": "https://wx3.sinaimg.cn/large/0063nN1zly1ik47nva3zcj32wg4pkkjq.jpg"
+  }
+}

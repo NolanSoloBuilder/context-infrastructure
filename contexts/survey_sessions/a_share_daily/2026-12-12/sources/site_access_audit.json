@@ -1,0 +1,133 @@
+{
+  "checked_at": "2026-12-12T09:04:50.247288+08:00",
+  "stage": "after_publication",
+  "checks": [
+    {
+      "hostname": "ashare.forgepane.com",
+      "agent": "curl",
+      "report_date": "2026-12-12",
+      "versions_match": true
+    },
+    {
+      "hostname": "ashare.forgepane.com",
+      "agent": "ios_safari_ua",
+      "report_date": "2026-12-12",
+      "versions_match": true
+    },
+    {
+      "hostname": "a-share.forgepane.com",
+      "agent": "curl",
+      "report_date": "2026-12-12",
+      "versions_match": true
+    },
+    {
+      "hostname": "a-share.forgepane.com",
+      "agent": "ios_safari_ua",
+      "report_date": "2026-12-12",
+      "versions_match": true
+    }
+  ],
+  "requests": [
+    {
+      "hostname": "ashare.forgepane.com",
+      "path": "/",
+      "agent": "curl",
+      "returncode": 0,
+      "http": 200,
+      "edge_address": "172.67.218.212",
+      "tls_verify": 0,
+      "cf-ray": "a688d1246decf7fd-SIN",
+      "content-type": "text/html",
+      "revision": "a580e5a958f0782a28a2c78858f6f6ebb1f649d5b9d5fce9814c2257cae35b29"
+    },
+    {
+      "hostname": "ashare.forgepane.com",
+      "path": "/",
+      "agent": "ios_safari_ua",
+      "returncode": 0,
+      "http": 200,
+      "edge_address": "172.67.218.212",
+      "tls_verify": 0,
+      "cf-ray": "a688d1247fcefdbe-SIN",
+      "content-type": "text/html",
+      "revision": "a580e5a958f0782a28a2c78858f6f6ebb1f649d5b9d5fce9814c2257cae35b29"
+    },
+    {
+      "hostname": "ashare.forgepane.com",
+      "path": "/report-meta.json",
+      "agent": "curl",
+      "returncode": 0,
+      "http": 200,
+      "edge_address": "172.67.218.212",
+      "tls_verify": 0,
+      "cf-ray": "a688d1246e3640bc-SIN",
+      "content-type": "application/json",
+      "report_date": "2026-12-12",
+      "revision": "a580e5a958f0782a28a2c78858f6f6ebb1f649d5b9d5fce9814c2257cae35b29"
+    },
+    {
+      "hostname": "ashare.forgepane.com",
+      "path": "/report-meta.json",
+      "agent": "ios_safari_ua",
+      "returncode": 0,
+      "http": 200,
+      "edge_address": "172.67.218.212",
+      "tls_verify": 0,
+      "cf-ray": "a688d12479df5f34-SIN",
+      "content-type": "application/json",
+      "report_date": "2026-12-12",
+      "revision": "a580e5a958f0782a28a2c78858f6f6ebb1f649d5b9d5fce9814c2257cae35b29"
+    },
+    {
+      "hostname": "a-share.forgepane.com",
+      "path": "/",
+      "agent": "curl",
+      "returncode": 0,
+      "http": 200,
+      "edge_address": "104.21.53.208",
+      "tls_verify": 0,
+      "cf-ray": "a688d12b3b44fdcc-SIN",
+      "content-type": "text/html",
+      "revision": "a580e5a958f0782a28a2c78858f6f6ebb1f649d5b9d5fce9814c2257cae35b29"
+    },
+    {
+      "hostname": "a-share.forgepane.com",
+      "path": "/",
+      "agent": "ios_safari_ua",
+      "returncode": 0,
+      "http": 200,
+      "edge_address": "104.21.53.208",
+      "tls_verify": 0,
+      "cf-ray": "a688d12b3b20b0a2-SIN",
+      "content-type": "text/html",
+      "revision": "a580e5a958f0782a28a2c78858f6f6ebb1f649d5b9d5fce9814c2257cae35b29"
+    },
+    {
+      "hostname": "a-share.forgepane.com",
+      "path": "/report-meta.json",
+      "agent": "curl",
+      "returncode": 0,
+      "http": 200,
+      "edge_address": "172.67.218.212",
+      "tls_verify": 0,
+      "cf-ray": "a688d134abb9f7fd-SIN",
+      "content-type": "application/json",
+      "report_date": "2026-12-12",
+      "revision": "a580e5a958f0782a28a2c78858f6f6ebb1f649d5b9d5fce9814c2257cae35b29"
+    },
+    {
+      "hostname": "a-share.forgepane.com",
+      "path": "/report-meta.json",
+      "agent": "ios_safari_ua",
+      "returncode": 0,
+      "http": 200,
+      "edge_address": "172.67.218.212",
+      "tls_verify": 0,
+      "cf-ray": "a688d1354cdaa0b8-SIN",
+      "content-type": "application/json",
+      "report_date": "2026-12-12",
+      "revision": "a580e5a958f0782a28a2c78858f6f6ebb1f649d5b9d5fce9814c2257cae35b29"
+    }
+  ],
+  "scope": "本机匿名 HTTPS 核验，包含常规请求和手机 Safari 请求标识。"
+}

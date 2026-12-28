@@ -1,0 +1,1682 @@
+2026年12月11日 美股盘后日报：今日美股行情、三大指数与要闻 · FiNews
+{"@context":"https://schema.org","@type":"WebSite","name":"FiNews 美股日报","description":"FiNews 美股盘后中文日报：每个交易日收盘后汇总美股三大指数、热门个股、美债利率走势，并用中文整理当日重要财经新闻与盘后总结。","inLanguage":"zh-CN","keywords":["美股日报","美股盘后","今日美股","美股行情","美股指数","美国股市"],"url":"https://finews.fyi/2026-12-11"}
+{"@context":"https://schema.org","@type":"NewsArticle","headline":"2026年12月11日 美股盘后日报：今日美股行情、三大指数与要闻","description":"2026-12-11 美股盘后日报：标普500微涨0.28%，纳指上涨1.09%，但道指下跌0.31%，市场风格明显偏向科技成长股。 波动率显著回落，VIX跌至23.25并大跌11.36%，显示盘面恐慌情绪有所缓和，但CNN恐惧与贪婪指数仍处于极度恐慌区间。 AI与半导体继续主导行情，博通大涨8.72%，M…","inLanguage":"zh-CN","keywords":["美股日报","美股盘后","今日美股","美股行情","美股指数","美国股市"],"datePublished":"2026-12-11","dateModified":"2026-12-11 23:11:45","url":"https://finews.fyi/2026-12-11","image":["https://finews.fyi/og.png"],"isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"FiNews 美股日报","logo":{"@type":"ImageObject","url":"https://finews.fyi/og.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://finews.fyi/2026-12-11"}}
+function trackEvent(name, data) {
+      try {
+        if (window.argos && typeof window.argos.track === "function") window.argos.track(name, data);
+      } catch (_) {}
+    }
+/* Georgia 的数字是老式数字（3、5、7、9 沉到基线下），夹在中文里高低参差；
+       这里只把数字、小数点、百分号、正负号映射到 Times New Roman 的等高数字，其它字符不受影响。 */
+    @font-face {
+      font-family: "Lining Digits";
+      src: local("Times New Roman"), local("TimesNewRomanPSMT");
+      unicode-range: U+0030-0039, U+002B-002E, U+0025;
+    }
+    :root {
+      color-scheme: light;
+      --bg: #ede8dc;
+      --panel: #fffdf6;
+      --ink: #111111;
+      --muted: #5c5a55;
+      --line: #171717;
+      --soft-line: #cfc7b8;
+      --hairline: #e2dbcf;
+      --paper: #fbf7ec;
+      --up: #176b43;
+      --down: #9f1d20;
+      --good: #176b43;
+      --bad: #9f1d20;
+      --accent: #111111;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 1px 1px, rgba(17, 17, 17, 0.045) 1px, transparent 0) 0 0 / 10px 10px,
+        linear-gradient(90deg, rgba(255,255,255,0.34), rgba(0,0,0,0.025)),
+        var(--bg);
+      color: var(--ink);
+      font-family: "Lining Digits", Georgia, "Times New Roman", "Noto Serif SC", "Songti SC", serif;
+      line-height: 1.58;
+    }
+    header {
+      background:
+        linear-gradient(rgba(255, 255, 255, 0.48), rgba(255, 255, 255, 0.08)),
+        var(--paper);
+      border-bottom: 4px double var(--line);
+    }
+    .wrap {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    .topbar {
+      align-items: center;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      justify-content: space-between;
+      min-height: 60px;
+      padding: 10px 0;
+    }
+    .topbar-rule {
+      background: var(--line);
+      flex: 1 1 40px;
+      height: 1px;
+      min-width: 24px;
+    }
+    .brand {
+      align-items: center;
+      color: inherit;
+      display: inline-flex;
+      flex-shrink: 0;
+      font-size: 32px;
+      font-weight: 900;
+      gap: 10px;
+      letter-spacing: 0;
+      line-height: 1;
+      text-decoration: none;
+    }
+    .brand-logo {
+      display: block;
+      height: 36px;
+      width: 36px;
+    }
+    .brand-word {
+      display: inline-block;
+    }
+    .topbar-right {
+      align-items: center;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      justify-content: flex-end;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    /* 日期选择器右侧的一组方形图标按钮，和选择器等高（32px），贴近它形成一组控件；
+       选择器是实心黑，这里用描边，悬停时反相成实心。 */
+    .topbar-links {
+      display: flex;
+      gap: 6px;
+      margin-left: -10px;
+    }
+    .topbar-link {
+      align-items: center;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      display: inline-flex;
+      height: 32px;
+      justify-content: center;
+      width: 32px;
+    }
+    .topbar-link:hover,
+    .topbar-link:focus-visible {
+      background: var(--ink);
+      color: var(--panel);
+    }
+    .topbar-icon {
+      display: block;
+    }
+    .date {
+      color: var(--ink);
+      font-size: 11px;
+      font-weight: 650;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .date-picker {
+      position: relative;
+    }
+    .date-trigger {
+      align-items: center;
+      background: var(--ink);
+      border: 1px solid var(--ink);
+      color: var(--panel);
+      cursor: pointer;
+      display: inline-flex;
+      font: inherit;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 650;
+      gap: 10px;
+      height: 32px;
+      justify-content: space-between;
+      letter-spacing: 0.02em;
+      min-width: 130px;
+      padding: 0 12px;
+    }
+    .date-trigger:disabled {
+      background: var(--panel);
+      border-color: var(--soft-line);
+      color: var(--muted);
+      cursor: default;
+    }
+    .date-trigger:disabled .chevron {
+      border-color: var(--muted);
+    }
+    .chevron {
+      border-bottom: 1px solid currentColor;
+      border-right: 1px solid currentColor;
+      display: inline-block;
+      height: 6px;
+      transform: rotate(45deg) translateY(-2px);
+      width: 6px;
+    }
+    .calendar-panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 38px rgba(17, 17, 17, 0.16);
+      display: none;
+      min-width: 292px;
+      padding: 12px;
+      position: absolute;
+      right: 0;
+      top: calc(100% + 6px);
+      z-index: 10;
+    }
+    .date-picker.open .calendar-panel {
+      display: grid;
+      gap: 10px;
+    }
+    .calendar-head {
+      align-items: center;
+      display: flex;
+      justify-content: space-between;
+    }
+    .calendar-month {
+      color: var(--ink);
+      font-family: "Lining Digits", Georgia, "Times New Roman", "Noto Serif SC", "Songti SC", serif;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1;
+    }
+    .calendar-nav {
+      align-items: center;
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      cursor: pointer;
+      display: inline-flex;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 750;
+      height: 28px;
+      justify-content: center;
+      line-height: 1;
+      margin-left: 4px;
+      padding: 0 9px;
+    }
+    .calendar-nav:disabled {
+      border-color: var(--hairline);
+      color: #aaa39a;
+      cursor: default;
+    }
+    .calendar-weekdays,
+    .calendar-grid {
+      display: grid;
+      gap: 4px;
+      grid-template-columns: repeat(7, 1fr);
+    }
+    .calendar-weekday {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: 0.04em;
+      text-align: center;
+    }
+    .calendar-day {
+      align-items: center;
+      aspect-ratio: 1;
+      background: transparent;
+      border: 1px solid transparent;
+      color: #aaa39a;
+      display: flex;
+      font: inherit;
+      font-size: 13px;
+      justify-content: center;
+      min-width: 0;
+      text-decoration: none;
+    }
+    .calendar-day.available {
+      border-color: var(--soft-line);
+      color: var(--ink);
+    }
+    .calendar-day.available:hover,
+    .calendar-day.available:focus {
+      background: #f0eee6;
+      outline: none;
+    }
+    .calendar-day.current {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--panel);
+    }
+    main {
+      background:
+        linear-gradient(rgba(255, 253, 246, 0.90), rgba(255, 253, 246, 0.90)),
+        var(--paper);
+      box-shadow: 0 18px 50px rgba(49, 42, 31, 0.14);
+      margin: 18px auto 44px;
+      padding: 20px 22px 34px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 326px;
+      gap: 22px;
+      align-items: start;
+    }
+    .main-column {
+      min-width: 0;
+    }
+    section, aside {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+    }
+    .block {
+      padding: 0;
+    }
+    h1, h2 {
+      margin: 0;
+      letter-spacing: 0;
+    }
+    .report-title {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      margin: 0 0 14px;
+    }
+    .section-heading {
+      border-bottom: 3px double var(--line);
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      line-height: 1.05;
+      margin-bottom: 7px;
+      padding-bottom: 8px;
+      white-space: nowrap;
+    }
+    .heatmap-section {
+      margin-bottom: 18px;
+    }
+    .heatmap-link {
+      display: block;
+      line-height: 0;
+      border: 1px solid var(--line);
+      background: var(--paper);
+    }
+    .heatmap-link svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .events-section {
+      border-top: 1px solid var(--line);
+      margin-top: 16px;
+      padding-top: 12px;
+    }
+    .events {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px;
+    }
+    .event-row {
+      align-items: baseline;
+      display: grid;
+      gap: 10px;
+      grid-template-columns: 66px 42px minmax(0, 1fr) 9px;
+      padding: 4px 0;
+    }
+    .event-row-newday {
+      border-top: 1px solid var(--hairline);
+      margin-top: 3px;
+      padding-top: 7px;
+    }
+    .event-day,
+    .event-time {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .event-day {
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: 0.06em;
+    }
+    .event-time {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 650;
+    }
+    .event-main {
+      align-items: baseline;
+      column-gap: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      min-width: 0;
+      row-gap: 1px;
+    }
+    .event-title {
+      font-size: 15px;
+      line-height: 1.35;
+    }
+    .event-row[data-impact="high"] .event-title {
+      font-weight: 800;
+    }
+    .event-row[data-kind="speech"] .event-title::before {
+      content: "讲话";
+      background: var(--ink);
+      color: var(--panel);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      margin-right: 6px;
+      padding: 2px 4px;
+      position: relative;
+      top: -2px;
+    }
+    .event-detail {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+    .event-impact {
+      border: 1.5px solid var(--down);
+      border-radius: 50%;
+      display: inline-block;
+      height: 8px;
+      position: relative;
+      top: -1px;
+      width: 8px;
+    }
+    .event-row[data-impact="high"] .event-impact {
+      background: var(--down);
+    }
+    .summary {
+      display: grid;
+      gap: 0;
+      margin-top: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .summary-item {
+      border-bottom: 1px solid var(--hairline);
+      display: grid;
+      gap: 12px;
+      grid-template-columns: 30px minmax(0, 1fr);
+      padding: 10px 0;
+    }
+    .summary-item:last-child { border-bottom: 0; }
+    .summary-number {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      padding-top: 4px;
+    }
+    .summary-text {
+      font-size: 17px;
+      line-height: 1.56;
+    }
+    .rail {
+      border-left: 3px double var(--line);
+      padding-left: 16px;
+    }
+    .indices {
+      display: grid;
+      gap: 0;
+    }
+    .market-group + .market-group {
+      margin-top: 20px;
+    }
+    .rail-feature {
+      display: block;
+      width: 100%;
+      max-width: 600px;
+      box-sizing: border-box;
+      padding: 6px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: inherit;
+      text-decoration: none;
+      overflow: hidden;
+      position: relative;
+    }
+    /* 赞助素材右上角的「赞助」标注；类名避开 ad / sponsor / badge 等字眼，免得被广告拦截插件隐藏。 */
+    .rail-feature-note {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      padding: 1px 6px;
+      background: rgba(0, 0, 0, 0.55);
+      color: #fff;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+      line-height: 16px;
+      letter-spacing: 0.08em;
+      pointer-events: none;
+    }
+    /* 素材按 2:1 自适应宽度，容器高度跟随；不要在容器上定比例，
+       否则内边距和边框会让内容区偏离 2:1，素材被 cover 裁边。 */
+    .rail-feature img,
+    .rail-feature video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 1;
+      object-fit: cover;
+    }
+    .rail-feature-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      height: 100%;
+      box-sizing: border-box;
+      padding: 10px;
+      border: 1px dashed var(--soft-line);
+      text-align: center;
+    }
+    .rail-feature-kicker {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+    }
+    .rail-feature-cta {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .rail-feature:hover .rail-feature-card { border-color: var(--line); }
+    .rail-feature:hover .rail-feature-cta { color: var(--ink); }
+    .rail-feature-group + .rail-feature-group {
+      margin-top: 10px;
+    }
+    .rail-feature-contact {
+      margin-top: 8px;
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+      text-align: right;
+    }
+    .rail-feature-contact a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .rail-feature-contact a:hover { color: var(--ink); }
+    .sister-site {
+      align-items: center;
+      display: flex;
+      gap: 12px;
+      padding: 10px 12px;
+    }
+    .rail-feature .sister-logo {
+      display: block;
+      flex-shrink: 0;
+      height: 40px;
+      object-fit: contain;
+      width: 40px;
+    }
+    .rail-feature .sister-logo svg {
+      display: block;
+      height: 100%;
+      width: 100%;
+    }
+    .sister-body {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .sister-name {
+      font-size: 17px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+    }
+    .sister-tagline {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    /* 箭头用内联 SVG 描边绘制：以前用伪元素拼（横杆 + 旋转方块的两条边），
+       杆会穿过箭头的 V 形顶点、尖角是斜接的方角，在不同 DPR 下粗细不一，看着别扭。 */
+    .sister-arrow {
+      color: var(--muted);
+      display: block;
+      flex-shrink: 0;
+      height: 14px;
+      margin-left: auto;
+      margin-right: 2px;
+      width: 18px;
+    }
+    .sister-site:hover .sister-arrow,
+    .sister-site:hover .sister-tagline { color: var(--ink); }
+    .subscribe-copy {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 4px 0 10px;
+    }
+    .subscribe-form {
+      display: flex;
+      gap: 6px;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .subscribe-input {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 0;
+      color: var(--ink);
+      flex: 1 1 auto;
+      font: inherit;
+      font-size: 14px;
+      height: 36px;
+      min-width: 0;
+      padding: 0 10px;
+    }
+    .subscribe-input:focus {
+      outline: 2px solid var(--line);
+      outline-offset: -1px;
+    }
+    .subscribe-button {
+      background: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 0;
+      color: var(--panel);
+      cursor: pointer;
+      flex: 0 0 auto;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      height: 36px;
+      padding: 0 16px;
+    }
+    .subscribe-button:hover { background: var(--panel); color: var(--ink); }
+    .subscribe-button:disabled { cursor: default; opacity: 0.6; }
+    .subscribe-status {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+      line-height: 1.5;
+      margin: 6px 0 0;
+      min-height: 0;
+    }
+    .subscribe-status:empty { display: none; }
+    .subscribe-status.ok { color: var(--good); }
+    .subscribe-status.error { color: var(--bad); }
+    .gauges {
+      display: grid;
+      gap: 0;
+    }
+    .gauge {
+      border-bottom: 1px solid var(--hairline);
+      padding: 10px 0;
+    }
+    .gauge:last-child {
+      border-bottom: 0;
+    }
+    .gauge-head {
+      align-items: center;
+      display: flex;
+      gap: 8px;
+      justify-content: space-between;
+    }
+    .gauge-label {
+      font-size: 15px;
+      font-weight: 750;
+    }
+    .gauge-info {
+      align-items: center;
+      background: transparent;
+      border: 0;
+      color: var(--muted);
+      cursor: pointer;
+      display: inline-flex;
+      height: 22px;
+      justify-content: center;
+      padding: 0;
+      width: 22px;
+    }
+    .gauge-info:hover,
+    .gauge-info:focus-visible {
+      color: var(--ink);
+      outline: none;
+    }
+    .gauge-value {
+      align-items: baseline;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+      margin-top: 4px;
+    }
+    .gauge-display {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 19px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+    .gauge-caption {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+    }
+    .gauge-bar {
+      background: var(--hairline);
+      height: 4px;
+      margin-top: 8px;
+      overflow: hidden;
+    }
+    .gauge-bar > span {
+      background: var(--muted);
+      display: block;
+      height: 100%;
+    }
+    .gauge[data-sentiment="good"] .gauge-display { color: var(--good); }
+    .gauge[data-sentiment="good"] .gauge-bar > span { background: var(--good); }
+    .gauge[data-sentiment="neutral"] .gauge-display { color: #9a6b00; }
+    .gauge[data-sentiment="neutral"] .gauge-bar > span { background: #9a6b00; }
+    .gauge[data-sentiment="bad"] .gauge-display { color: var(--bad); }
+    .gauge[data-sentiment="bad"] .gauge-bar > span { background: var(--bad); }
+    .gauge-method {
+      border-left: 2px solid var(--soft-line);
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.55;
+      margin-top: 9px;
+      padding-left: 10px;
+    }
+    .index-row,
+    .stock-row,
+    .treasury-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .index-row:last-child,
+    .stock-row:last-child,
+    .treasury-row:last-child { border-bottom: 0; }
+    .index-name,
+    .stock-name,
+    .treasury-name {
+      font-size: 15px;
+      font-weight: 750;
+      overflow-wrap: anywhere;
+    }
+    .stock-name,
+    .treasury-name {
+      font-size: 14px;
+    }
+    .index-symbol,
+    .stock-symbol,
+    .treasury-symbol,
+    .quote-link {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+      margin-top: 2px;
+    }
+    .quote-link {
+      display: inline-block;
+      text-decoration: none;
+    }
+    .quote-link:hover {
+      text-decoration: underline;
+    }
+    .index-value,
+    .stock-value,
+    .treasury-value {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 13px;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .move {
+      display: block;
+      font-size: 12px;
+      margin-top: 2px;
+    }
+    .move.up { color: var(--up); }
+    .move.down { color: var(--down); }
+    .news-section {
+      border-top: 1px solid var(--line);
+      margin-top: 16px;
+      padding-top: 12px;
+    }
+    .news-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 20px;
+      margin-top: 0;
+      padding-top: 8px;
+    }
+    .news-item {
+      break-inside: avoid;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .news-item:first-child {
+      border-bottom: 1px solid var(--line);
+      grid-column: 1 / -1;
+      padding-top: 0;
+    }
+    .news-item:first-child .news-title {
+      font-size: 24px;
+      line-height: 1.12;
+    }
+    .news-item:first-child .news-summary {
+      font-size: 15px;
+      max-width: 760px;
+    }
+    .news-title {
+      color: var(--accent);
+      font-size: 18px;
+      font-weight: 850;
+      line-height: 1.18;
+      text-decoration: none;
+    }
+    .news-title:hover { text-decoration: underline; }
+    .news-meta {
+      margin: 5px 0;
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+      font-weight: 650;
+      letter-spacing: 0.02em;
+    }
+    .news-summary {
+      margin: 0;
+      color: #2d2d2d;
+      font-size: 14px;
+      line-height: 1.52;
+    }
+    .sources {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+      margin-top: 8px;
+    }
+    .empty {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      min-height: 360px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: var(--muted);
+    }
+    .empty h1 {
+      border: 0;
+      padding: 0;
+    }
+    @media (max-width: 860px) {
+      .topbar {
+        gap: 8px 12px;
+        min-height: 52px;
+        padding: 8px 0;
+      }
+      .brand {
+        font-size: 24px;
+        gap: 8px;
+      }
+      .brand-logo {
+        height: 30px;
+        width: 30px;
+      }
+      .topbar-rule {
+        display: none;
+      }
+      .topbar-right {
+        display: contents;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .rail {
+        border-left: 0;
+        border-top: 2px solid var(--line);
+        padding-left: 0;
+        padding-top: 18px;
+      }
+      .summary {
+        margin-top: 4px;
+      }
+      .news-list {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 26px;
+      }
+      .report-title {
+        font-size: 24px;
+      }
+      .section-heading {
+        font-size: 20px;
+      }
+      .date {
+        align-self: stretch;
+        border-top: 1px solid var(--hairline);
+        /* 基准占满整行减去图标组（58px + 12px 列间距），保证换到第二行且图标同行。 */
+        flex: 1 1 calc(100% - 72px);
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        min-width: 0;
+        order: 3;
+        padding-top: 6px;
+        white-space: normal;
+      }
+      .date-picker {
+        margin-left: auto;
+      }
+      .date-trigger {
+        min-width: 0;
+      }
+      /* topbar-right 在窄屏是 display: contents，图标组直接成为 topbar 的 flex 子项：
+         和更新时间同在第二行、靠右，去掉描边只留字形。负 margin 补上列间距，
+         让两者的 border-top 连成一条线。 */
+      .topbar-links {
+        align-items: center;
+        align-self: stretch;
+        border-top: 1px solid var(--hairline);
+        gap: 2px;
+        margin-left: -12px;
+        order: 4;
+        padding-left: 12px;
+        padding-top: 6px;
+      }
+      .topbar-link {
+        border: 0;
+        color: var(--muted);
+        height: 24px;
+        margin: -3px 0; /* 点击区 24px，占位 18px，和更新时间的文字行对齐 */
+        width: 28px;
+      }
+      .topbar-link:hover,
+      .topbar-link:focus-visible {
+        background: none;
+        color: var(--ink);
+      }
+    }
+    @media (max-width: 560px) {
+      h1 {
+        font-size: 20px;
+      }
+      .report-title {
+        font-size: 21px;
+      }
+      .section-heading {
+        font-size: 18px;
+        white-space: normal;
+      }
+      .summary-item {
+        grid-template-columns: 28px minmax(0, 1fr);
+      }
+      .event-row {
+        gap: 8px;
+        grid-template-columns: 58px 40px minmax(0, 1fr) 8px;
+      }
+      .event-title {
+        font-size: 14px;
+      }
+      .summary-text {
+        font-size: 16px;
+      }
+      .news-item:first-child {
+        grid-column: auto;
+      }
+      .news-item:first-child .news-title {
+        font-size: 20px;
+      }
+    }
+FiNews
+美股日报 · 更新
+2026-12-11 23:11:45 UTC
+2026-12-11
+‹
+›
+日
+一
+二
+三
+四
+五
+六
+2026年12月11日 美股盘后日报
+头部个股热力图
+美股头部个股热力图 2026-12-11
+2026 年 12 月 11 日
+−0.31%
+道指
++1.09%
+纳指
++0.28%
+标普 500
+科技
+Apple −0.81%
+AAPL
+−0.81%
+Microsoft −0.38%
+MSFT
+−0.38%
+Nvidia +1.56%
+NVDA
++1.56%
+Broadcom +8.72%
+AVGO
++8.72%
+Micron +6.62%
+MU
++6.62%
+AMD +3.15%
+AMD
++3.15%
+Cisco +1.29%
+CSCO
++1.29%
+Palantir −0.57%
+PLTR
+−0.57%
+Palo Alto Networks +0.16%
+PANW
++0.16%
+Intel +2.57%
+INTC
++2.57%
+Oracle +0.43%
+ORCL
++0.43%
+IBM −1.11%
+IBM
+−1.11%
+Texas Instruments +2.25%
+TXN
++2.25%
+Arista Networks +0.79%
+ANET
++0.79%
+Qualcomm +2.43%
+QCOM
++2.43%
+Salesforce −2.87%
+CRM
+−2.87%
+Amphenol +1.75%
+APH
+Adobe +1.90%
+ServiceNow −5.50%
+Intuit −0.65%
+CrowdStrike −1.35%
+KLA +4.29%
+通信服务
+Alphabet −1.15%
+GOOGL
+−1.15%
+Meta Platforms +5.85%
+META
++5.85%
+Netflix +3.17%
+NFLX
++3.17%
+Disney −0.54%
+DIS
+−0.54%
+Verizon −0.17%
+VZ
+−0.17%
+T-Mobile US −1.96%
+TMUS
+−1.96%
+AT&T +0.27%
+T
++0.27%
+Comcast +0.38%
+CMCSA
+金融
+Berkshire Hathaway −0.50%
+BRK-B
+−0.50%
+JPMorgan Chase −0.09%
+JPM
+−0.09%
+Visa −0.26%
+V
+−0.26%
+Mastercard −0.30%
+MA
+−0.30%
+Bank of America +0.02%
+BAC
++0.02%
+Morgan Stanley −0.13%
+MS
+−0.13%
+Wells Fargo −1.56%
+WFC
+−1.56%
+Goldman Sachs +0.24%
+GS
++0.24%
+American Express −0.55%
+AXP
+−0.55%
+Citigroup −1.20%
+C
+−1.20%
+BlackRock −0.36%
+BLK
+−0.36%
+Charles Schwab −2.27%
+SCHW
+−2.27%
+S&P Global −0.16%
+SPGI
+Progressive −1.80%
+PGR
+非必需消费
+Amazon +1.00%
+AMZN
++1.00%
+Tesla +0.37%
+TSLA
++0.37%
+Home Depot +0.25%
+HD
++0.25%
+McDonald's +0.16%
+MCD
++0.16%
+TJX +1.60%
+TJX
+Lowe's +0.11%
+LOW
+Starbucks −1.37%
+Nike +0.21%
+医疗健康
+Eli Lilly +0.36%
+LLY
++0.36%
+Johnson & Johnson +0.50%
+JNJ
++0.50%
+AbbVie −0.77%
+ABBV
+−0.77%
+Merck −0.22%
+MRK
+−0.22%
+UnitedHealth −1.25%
+UNH
+−1.25%
+Amgen +0.14%
+AMGN
++0.14%
+Thermo Fisher −0.38%
+TMO
+−0.38%
+Gilead −1.87%
+GILD
+−1.87%
+Abbott +0.89%
+ABT
++0.89%
+Danaher +0.10%
+DHR
++0.10%
+Pfizer −0.82%
+PFE
+−0.82%
+Intuitive Surgical +1.78%
+Vertex −0.61%
+VRTX
+−0.61%
+Boston Scientific +2.90%
+必需消费
+Walmart −0.36%
+WMT
+−0.36%
+Costco −1.64%
+COST
+−1.64%
+Procter & Gamble −0.39%
+PG
+−0.39%
+Coca-Cola −1.05%
+KO
+−1.05%
+Philip Morris −1.35%
+PM
+−1.35%
+PepsiCo −0.15%
+PEP
+Altria −2.47%
+MO
+Mondelez −1.15%
+MDLZ
+工业
+GE Aerospace +3.34%
+GE
++3.34%
+RTX +0.64%
+RTX
++0.64%
+Caterpillar −0.04%
+CAT
+−0.04%
+GE Vernova −0.99%
+GEV
+−0.99%
+Deere −0.84%
+DE
+−0.84%
+Union Pacific +0.71%
+UNP
++0.71%
+Honeywell +0.26%
+HON
++0.26%
+Lockheed Martin −1.30%
+LMT
+−1.30%
+Uber −0.30%
+Eaton +0.14%
+Boeing +1.16%
+能源
+Exxon Mobil −5.26%
+XOM
+−5.26%
+Chevron −5.53%
+CVX
+−5.53%
+ConocoPhillips −5.05%
+COP
+其他
+Linde −0.67%
+LIN
+−0.67%
+NextEra Energy −2.90%
+NEE
+Southern Company −1.55%
+-3%
+-2%
+-1%
+0%
++1%
++2%
++3%
+方块面积 = 市值 · 颜色 = 当日涨跌幅 · 数据 Yahoo Finance
+https://finews.fyi
+方块面积按市值加权，颜色为当日涨跌幅；共 91 只个股。
+盘后总结
+01
+标普 500 微涨 0.28%，纳指上涨 1.09%，但道指下跌 0.31%，市场风格明显偏向科技成长股。
+02
+波动率显著回落，VIX 跌至 23.25 并大跌 11.36%，显示盘面恐慌情绪有所缓和，但 CNN 恐惧与贪婪指数仍处于极度恐慌区间。
+03
+AI 与半导体继续主导行情，博通大涨 8.72%，Meta 涨 5.85%，英伟达上涨 1.56%，带动纳指反弹。
+04
+传统权重股和部分大型科技承压，Alphabet、苹果和微软收跌，拖累指数内部表现分化。
+05
+宏观上，10 年期美债收益率回落至 4.88%，美元指数小幅走弱，油价下跌继续支撑航空等受益板块。
+06
+个股层面，FDA 批准礼来 Foundayo 用于 2 型糖尿病，利好医药板块；Netflix 拿下世界杯美国转播权，强化其直播体育布局。
+07
+风险方面，通胀与降息路径仍是市场焦点，未来一周将迎来 PPI、零售销售、工业产出和失业金数据，可能放大波动。
+来源：Yahoo Finance、CNBC Markets、MarketWatch、NYTimes Business
+近期事件
+周二 12/15
+21:30
+PPI 生产者物价指数
+前值 6.5%；核心 前值 0.3%
+21:30
+纽约联储制造业指数
+前值 7.80
+周三 12/16
+21:30
+零售销售
+前值 0.2%；核心 前值 0.6%
+22:15
+工业产出
+前值 -0.4%
+周四 12/17
+21:30
+营建许可
+前值 1.297M
+21:30
+新屋开工
+前值 9.9%
+21:30
+初请失业金人数
+前值 193K
+21:30
+费城联储制造业指数
+前值 6.3
+周五 12/18
+23:00
+密歇根大学消费者信心指数
+预期 55.7，前值 51.5
+北京时间；● 高影响 ○ 中等影响。
+主要新闻
+博通业绩超预期并上调 AI 指引，股价大涨带动纳指反弹
+Yahoo Finance · 2026-12-11T22:50:02.000Z
+博通公布优于预期的季度业绩，并提高 AI 相关业务指引，股价单日大涨 8.72%。市场将其视为 AI 需求仍具韧性的信号，推动纳指明显走强，也提振了半导体板块情绪。
+Meta 强势上涨，AI 交易重获资金青睐
+CNBC Markets · 2026-12-11T19:23:22.000Z
+Meta 在震荡市中表现强劲，股价上涨 5.85%，成为大型科技股中的领涨者之一。市场普遍将其视为 AI 与广告业务仍具支撑力的代表，带动科技板块风险偏好回升。
+英伟达相关担忧持续发酵，监管与披露问题引发关注
+CNBC Markets · 2026-12-11T22:29:18.000Z
+围绕英伟达的监管审视和披露问题继续升温，相关报道显示，市场对其公司治理、信息披露和高层背景的关注度明显提高。尽管英伟达股价当日上涨 1.56%，但该事件仍是 AI 板块的潜在风险点。
+美股周五收盘分化，纳指反弹而道指下跌
+Yahoo Finance · 2026-12-11T22:25:17.000Z
+市场周五收盘表现分化，纳指受 AI 股票回升带动反弹，道指则受到能源等板块拖累而下跌。总体来看，风险偏好有所修复，但广度仍偏弱。
+美国航空股受油价下跌提振
+Yahoo Finance · 2026-12-11T22:36:53.000Z
+油价跌至四个月低位，缓解了航空公司最主要的运营成本压力，美国航空股因此明显走强。市场将其视为能源价格回落向航空等消费出行板块传导的典型案例。
+Netflix 赢得 2030 和 2034 年世界杯美国转播权，扩展直播体育版图
+CNBC Markets · 2026-12-11T19:48:24.000Z
+Netflix 击败多家竞争对手，拿下 2030 和 2034 年世界杯在美国的转播权，进一步扩大其直播体育内容布局。市场关注这一举措是否能带动广告收入和观看时长提升。
+礼来新药获 FDA 批准用于 2 型糖尿病
+CNBC Markets · 2026-12-11T21:43:24.000Z
+FDA 批准礼来的 Foundayo 药物用于 2 型糖尿病，适应症从减重扩展到更广泛的糖尿病治疗场景。这一进展有助于强化礼来在代谢类药物市场的竞争优势。
+油价大跌，市场对中东冲突缓和的预期升温
+CNBC Markets · 2026-12-11T19:58:33.000Z
+受政治局势变化影响，市场对伊朗相关冲突降温的预期升温，原油价格周五下跌约 6%。油价走弱有助于缓解通胀压力，并改善部分运输和航空行业成本前景。
+美债收益率回落，长端利率继续降温
+美国 5 年期、10 年期、20 年期和 30 年期国债收益率均小幅回落，反映出市场对利率上行的压力略有缓解。利率下行通常对成长股估值更有利，也有助于科技板块情绪修复。
+市场恐慌情绪下降，但整体仍偏谨慎
+VIX 跌至 23.25，单日大跌 11.36%，说明市场波动压力明显缓和。不过 CNN 恐惧与贪婪指数仍在极度恐慌区间，显示投资者情绪尚未完全修复。
+未来一周将迎来多项重磅经济数据
+接下来一周将公布 PPI、纽约联储制造业指数、零售销售、工业产出、营建许可、新屋开工、初请失业金人数以及密歇根大学消费者信心指数。若数据偏热，可能重新强化市场对通胀和利率的担忧。
+私人信贷 2027 年再融资压力上升
+CNBC Markets · 2026-12-11T12:03:29.000Z
+报道指出，随着利率上行，2027 年到期的中型市场私人信贷规模较大，弱资质借款人可能面临更严格的融资条件。该主题提醒市场关注信用风险和再融资压力外溢。
+AI 算力基础设施融资压力浮现
+CNBC Markets · 2026-12-11T12:42:27.000Z
+Nvidia 支持的 Nscale 已签下大额 AI 合作协议，但当前正为融资发愁，并暂停了其西弗吉尼亚 AI 园区建设。该消息显示，AI 基础设施扩张虽快，但资金链和资本开支压力正在上升。
+Chewy 本周大涨，业绩和指引改善受追捧
+Yahoo Finance · 2026-12-11T21:58:36.000Z
+Chewy 凭借超预期表现和上调展望推动股价本周走强，显示宠物消费需求仍具韧性。市场也在关注其增长扩张是否具备持续性。
+Shopify 受节日销售动能提振上涨
+Yahoo Finance · 2026-12-11T22:13:42.000Z
+Shopify 受强劲节日销售势头和增长扩散预期推动而上涨，交易量明显放大。投资者正等待其下一份财报，以判断增长是否能够延续。
+Nio 因新车型亮相上涨
+Yahoo Finance · 2026-12-11T22:18:48.000Z
+Nio 在 Firefly 收藏版亮相后受到市场关注，成交活跃度明显高于过去三个月均值。该事件为其品牌和新品预期提供了短线催化。
+Comcast 跑赢大盘，股价当天上涨
+Yahoo Finance · 2026-12-11T21:50:01.000Z
+Comcast 在最近一个交易日上涨 1.96%，表现优于整体市场。报道未给出重大事件驱动，更像是个股层面的相对强势表现。
+Strategy 股价下跌，未能跟上市场反弹
+Yahoo Finance · 2026-12-11T21:50:01.000Z
+Strategy 在市场走强的背景下仍下跌 4.83%，显示该股与整体风险偏好脱钩。投资者对其波动性和资产敞口仍较为敏感。
+OpenAI 发布新模型，AI 竞争继续升温
+CNBC Markets · 2026-12-11T19:00:01.000Z
+OpenAI 推出最新模型，显示生成式 AI 竞争仍在加速。新产品发布有望继续推动行业关注度，但也可能加剧市场对 AI 回报周期的争论。
+Fed 官员继续强调通胀压力
+CNBC Markets · 2026-12-11T19:52:02.000Z
+美联储官员对通胀的担忧延续，部分表态指向服务通胀及 AI 建设相关价格压力仍需警惕。相关言论强化了市场对利率维持高位更久的担忧。
+主权和地缘政治风险仍受关注
+中东局势、乌克兰相关进展以及全球贸易政策变化继续成为市场关注点。地缘政治若再度升温，可能通过油价、供应链和风险偏好影响美股。
+广告位招商
+发送邮件至 i@elsetech.app
+FinDog
+一站式美股投研平台
+A 股日报
+A 股收盘中文日报，每个交易日更新
+A.I. 日报
+每天 10 分钟，跟上最新 AI 趋势
+赞助广告联系
+i@elsetech.app
+邮件订阅
+每个交易日盘后，把当日摘要和日报链接发到你的邮箱。
+订阅
+市场温度
+恐慌贪婪指数
+24 · 极度恐慌
+CNN Fear & Greed · 2026-12-11
+CNN 恐慌与贪婪指数，综合 7 个市场指标（股价动量、强弱、广度、期权、波动率、避险与垃圾债需求）得出 0–100 分。0 为极度恐慌，100 为极度贪婪。数据来源：CNN Business。
+主要指数
+标普 500
+^GSPC
+7,066.17
++19.6 / +0.28%
+纳斯达克综合指数
+^IXIC
+23,587.96
++253.62 / +1.09%
+道琼斯工业平均指数
+^DJI
+48,993.88
+-154.71 / -0.31%
+罗素 2000
+^RUT
+2,646.16
+-6.87 / -0.26%
+VIX 波动率指数
+^VIX
+23.25
+-2.98 / -11.36%
+美元指数
+DX-Y.NYB
+105.49
+-0.18 / -0.17%
+主要股票
+Vanguard S&P 500 ETF
+VOO
+648.43
++1.7 / +0.26%
+Invesco QQQ Trust
+QQQ
+640.57
++7.97 / +1.26%
+Vanguard Total World Stock ETF
+VT
+146.11
++0.11 / +0.08%
+Nvidia
+NVDA
+127.53
++1.96 / +1.56%
+Alphabet
+GOOGL
+268.85
+-3.13 / -1.15%
+Apple
+AAPL
+338.65
+-2.78 / -0.81%
+Microsoft
+MSFT
+439.91
+-1.69 / -0.38%
+Amazon
+AMZN
+252.39
++2.5 / +1.00%
+Broadcom
+AVGO
+350.8
++28.14 / +8.72%
+Meta Platforms
+META
+687.34
++38 / +5.85%
+Tesla
+TSLA
+349.17
++1.3 / +0.37%
+Berkshire Hathaway
+BRK-B
+560.72
+-2.83 / -0.50%
+Eli Lilly
+LLY
+1,374.86
++4.88 / +0.36%
+美债利率
+美国 5 年期国债
+5Y
+4.73%
+-0.05 pct / -1.05%
+美国 10 年期国债
+10Y
+4.88%
+-0.05 pct / -1.01%
+美国 20 年期国债
+20Y
+5.30%
+-0.05 pct / -0.93%
+美国 30 年期国债
+30Y
+5.26%
+-0.04 pct / -0.75%
+主要汇率
+比特币
+BTC-USD
+46,800.98
+-75.65 / -0.16%
+以太坊
+ETH-USD
+1,444.96
+-3.1 / -0.21%
+const picker = document.getElementById("date-picker");
+    const trigger = document.getElementById("date-trigger");
+    const panel = document.getElementById("calendar-panel");
+    const grid = document.getElementById("calendar-grid");
+    const monthLabel = document.getElementById("calendar-month");
+    const prevButton = document.getElementById("calendar-prev");
+    const nextButton = document.getElementById("calendar-next");
+    const availableDates = ["2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-04","2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-27","2026-11-25","2026-11-24","2026-11-23","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-23","2026-10-22","2026-10-21","2026-10-20","2026-10-19","2026-10-16","2026-10-15","2026-10-14","2026-10-13","2026-10-12","2026-10-09","2026-10-08","2026-10-07","2026-10-06","2026-10-05","2026-10-02","2026-10-01","2026-09-30","2026-09-29","2026-09-28","2026-09-25","2026-09-24","2026-09-23","2026-09-22","2026-09-21","2026-09-18","2026-09-17","2026-09-16","2026-09-15","2026-09-14","2026-09-11","2026-09-10","2026-09-09","2026-09-08","2026-09-04","2026-09-03","2026-09-02","2026-09-01","2026-08-31","2026-08-28","2026-08-27","2026-08-26","2026-08-25","2026-08-24","2026-08-21","2026-08-20","2026-08-19","2026-08-18","2026-08-17","2026-08-14","2026-08-13","2026-08-12","2026-08-11","2026-08-10","2026-08-07","2026-08-06","2026-08-05","2026-08-04","2026-08-03","2026-07-31","2026-07-30","2026-07-29","2026-07-28","2026-07-27","2026-07-24","2026-07-23","2026-07-22","2026-07-21","2026-07-20","2026-07-17","2026-07-16","2026-07-15","2026-07-14","2026-07-13","2026-07-10","2026-07-09","2026-07-08","2026-07-07","2026-07-06","2026-07-02","2026-07-01","2026-06-30","2026-06-29","2026-06-26","2026-06-25","2026-06-24","2026-06-23","2026-06-22","2026-06-18","2026-06-17","2026-06-16","2026-06-15"];
+    const activeDate = "2026-12-11";
+    const availableSet = new Set(availableDates);
+    const availableMonths = Array.from(new Set(availableDates.map((date) => date.slice(0, 7)))).sort();
+    let visibleMonth = (activeDate || availableDates[0] || "").slice(0, 7);
+    const closePicker = () => {
+      picker?.classList.remove("open");
+      trigger?.setAttribute("aria-expanded", "false");
+    };
+    trigger?.addEventListener("click", () => {
+      const nextOpen = !picker?.classList.contains("open");
+      picker?.classList.toggle("open", nextOpen);
+      trigger.setAttribute("aria-expanded", String(nextOpen));
+      if (nextOpen) renderCalendar();
+    });
+    document.addEventListener("click", (event) => {
+      if (picker && !picker.contains(event.target)) closePicker();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closePicker();
+      if (event.key === "ArrowDown" && picker?.classList.contains("open")) {
+        event.preventDefault();
+        panel?.querySelector("a")?.focus();
+      }
+    });
+    prevButton?.addEventListener("click", () => moveMonth(-1));
+    nextButton?.addEventListener("click", () => moveMonth(1));
+
+    function moveMonth(delta) {
+      const index = availableMonths.indexOf(visibleMonth);
+      const nextMonth = availableMonths[index + delta];
+      if (!nextMonth) return;
+      visibleMonth = nextMonth;
+      renderCalendar();
+    }
+
+    function renderCalendar() {
+      if (!grid || !monthLabel || !visibleMonth) return;
+      const [year, month] = visibleMonth.split("-").map(Number);
+      const firstDay = new Date(Date.UTC(year, month - 1, 1));
+      const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate();
+      const leadingDays = firstDay.getUTCDay();
+      const monthIndex = availableMonths.indexOf(visibleMonth);
+      monthLabel.textContent = year + " 年 " + month + " 月";
+      if (prevButton) prevButton.disabled = monthIndex <= 0;
+      if (nextButton) nextButton.disabled = monthIndex === -1 || monthIndex >= availableMonths.length - 1;
+      const cells = [];
+      for (let i = 0; i < leadingDays; i += 1) {
+        cells.push('<span class="calendar-day" aria-hidden="true"></span>');
+      }
+      for (let day = 1; day <= daysInMonth; day += 1) {
+        const date = year + "-" + String(month).padStart(2, "0") + "-" + String(day).padStart(2, "0");
+        if (availableSet.has(date)) {
+          const current = date === activeDate ? " current" : "";
+          const ariaCurrent = date === activeDate ? ' aria-current="date"' : "";
+          cells.push('<a class="calendar-day available' + current + '" href="/' + date + '"' + ariaCurrent + '>' + day + '</a>');
+        } else {
+          cells.push('<span class="calendar-day">' + day + '</span>');
+        }
+      }
+      grid.innerHTML = cells.join("");
+    }
+    renderCalendar();
+
+    document.querySelectorAll(".gauge-info").forEach((button) => {
+      button.addEventListener("click", () => {
+        const panel = document.getElementById(button.getAttribute("aria-controls"));
+        if (!panel) return;
+        const willOpen = panel.hasAttribute("hidden");
+        if (willOpen) {
+          panel.removeAttribute("hidden");
+          trackEvent("gauge-method-open", { gauge: button.getAttribute("data-gauge") || "unknown" });
+        } else {
+          panel.setAttribute("hidden", "");
+        }
+        button.setAttribute("aria-expanded", String(willOpen));
+      });
+    });
+
+    // Argos 自定义事件：日期切换、新闻外链、行情外链。
+    // 用事件委托，因为日历格子会被 renderCalendar() 反复重建。
+    document.addEventListener("click", (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target) return;
+      const dateLink = target.closest("a.calendar-day.available");
+      if (dateLink) {
+        trackEvent("select-date", { current: dateLink.hasAttribute("aria-current") });
+        return;
+      }
+      const newsLink = target.closest("a.news-title");
+      if (newsLink) {
+        trackEvent("news-click", { source: newsLink.getAttribute("data-source") || "unknown" });
+        return;
+      }
+      const adLink = target.closest("a.rail-feature, a.topbar-link");
+      if (adLink) {
+        trackEvent("ad-click", { sponsor: adLink.getAttribute("data-sponsor") || "none" });
+        return;
+      }
+      const quoteLink = target.closest("a.quote-link");
+      if (quoteLink) {
+        trackEvent("quote-click", {
+          kind: quoteLink.getAttribute("data-kind") || "unknown",
+          symbol: quoteLink.getAttribute("data-symbol") || "unknown"
+        });
+      }
+    });
+
+    // 邮件订阅：拦截表单提交改为 JSON 请求，把结果显示在表单下方；
+    // 脚本不可用时表单会按普通 POST 提交，服务端返回 HTML 页面。
+    const subscribeForm = document.getElementById("subscribe-form");
+    if (subscribeForm) {
+      const subscribeStatus = document.getElementById("subscribe-status");
+      const subscribeButton = subscribeForm.querySelector("button");
+      subscribeForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const email = subscribeForm.elements.email.value.trim();
+        subscribeButton.disabled = true;
+        subscribeStatus.className = "subscribe-status";
+        subscribeStatus.textContent = "提交中…";
+        try {
+          const response = await fetch("/api/subscribe", {
+            method: "POST",
+            headers: { "content-type": "application/json", accept: "application/json" },
+            body: JSON.stringify({ email })
+          });
+          const data = await response.json().catch(() => ({}));
+          subscribeStatus.textContent = data.message || (response.ok ? "已提交。" : "提交失败，请稍后再试。");
+          subscribeStatus.classList.add(response.ok ? "ok" : "error");
+          if (response.ok) {
+            trackEvent("subscribe", { status: data.status || "unknown" });
+            if (data.status === "pending") subscribeForm.reset();
+          }
+        } catch (_) {
+          subscribeStatus.textContent = "网络错误，请稍后再试。";
+          subscribeStatus.classList.add("error");
+        } finally {
+          subscribeButton.disabled = false;
+        }
+      });
+    }
+
+    const updatedEl = document.getElementById("updated-at");
+    if (updatedEl) {
+      const parsed = new Date(updatedEl.getAttribute("data-utc"));
+      if (!isNaN(parsed.getTime())) {
+        const pad = (n) => String(n).padStart(2, "0");
+        updatedEl.textContent =
+          parsed.getFullYear() + "-" + pad(parsed.getMonth() + 1) + "-" + pad(parsed.getDate()) +
+          " " + pad(parsed.getHours()) + ":" + pad(parsed.getMinutes()) + ":" + pad(parsed.getSeconds());
+      }
+    }
+(function () {
+      const modelContext = document.modelContext || navigator.modelContext;
+      if (!modelContext) return;
+      const fetchJson = async (path) => {
+        const response = await fetch(path, { headers: { accept: "application/json" } });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data && data.error ? data.error : "request_failed_" + response.status);
+        return data;
+      };
+      const runTool = async (tool, args) => {
+        if (typeof trackEvent === "function") trackEvent("webmcp-tool-call", { tool: tool.name });
+        return tool.run(args);
+      };
+      const tools = [
+        {
+          name: "list_report_dates",
+          description: "列出 FiNews 全部可用的美股盘后日报日期（美东交易日，YYYY-MM-DD，最新在前）。",
+          inputSchema: { type: "object", properties: {} },
+          async run() {
+            return fetchJson("/api/reports/dates");
+          }
+        },
+        {
+          name: "get_latest_report",
+          description: "获取最新一期美股盘后中文日报，包含主要指数、重点个股、国债收益率、汇率、市场情绪指标、要点总结和财经新闻列表。",
+          inputSchema: { type: "object", properties: {} },
+          async run() {
+            return fetchJson("/api/reports/latest");
+          }
+        },
+        {
+          name: "get_report_by_date",
+          description: "按日期获取某一期美股盘后中文日报；日期须是 list_report_dates 返回的交易日。",
+          inputSchema: {
+            type: "object",
+            properties: {
+              date: { type: "string", description: "报告日期，格式 YYYY-MM-DD" }
+            },
+            required: ["date"]
+          },
+          async run(args) {
+            const date = args && args.date;
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(String(date || ""))) {
+              throw new Error("date 必须是 YYYY-MM-DD 格式");
+            }
+            return fetchJson("/api/reports/" + date);
+          }
+        }
+      ];
+      if (typeof modelContext.registerTool === "function") {
+        for (const tool of tools) {
+          Promise.resolve(modelContext.registerTool({
+            name: tool.name,
+            description: tool.description,
+            inputSchema: tool.inputSchema,
+            execute: async (args) => JSON.stringify(await runTool(tool, args))
+          })).catch((error) => console.warn("WebMCP registerTool failed:", tool.name, error));
+        }
+      } else if (typeof modelContext.provideContext === "function") {
+        modelContext.provideContext({
+          tools: tools.map((tool) => ({
+            name: tool.name,
+            description: tool.description,
+            inputSchema: tool.inputSchema,
+            execute: async (args) => ({
+              content: [{ type: "text", text: JSON.stringify(await runTool(tool, args)) }]
+            })
+          }))
+        });
+      }
+    })();

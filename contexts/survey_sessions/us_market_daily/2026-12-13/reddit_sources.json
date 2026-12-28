@@ -1,0 +1,49 @@
+{
+  "reviewed_at": "2026-12-12T23:34:21.333378+00:00",
+  "status": "partial",
+  "communities": [
+    "investing",
+    "stocks",
+    "SecurityAnalysis",
+    "ValueInvesting",
+    "Bogleheads",
+    "ETFs"
+  ],
+  "windows": [
+    "new",
+    "top/day"
+  ],
+  "posts": [
+    {
+      "url": "https://www.reddit.com/r/stocks/comments/1yj0xdm/rstocks_weekend_discussion_saturday_dec_12_2026/",
+      "id": "1yj0xdm",
+      "community": "stocks",
+      "published_at": null,
+      "collected_at": "2026-12-12T23:34:21.333378+00:00",
+      "read_scope": "周末帖正文及有限评论，发帖日期可见但无绝对时分",
+      "status": "未作为新增社交判断"
+    },
+    {
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yiwenn/coreweave_crwv_to_be_kicked_out_of_nasdaq_100/",
+      "id": "1yiwenn",
+      "community": "wallstreetbets",
+      "published_at": null,
+      "collected_at": "2026-12-12T23:34:21.333378+00:00",
+      "read_scope": "原文和可见评论；评论含纳入后的价格、资金推测；原帖未核绝对时分",
+      "claim": "CoreWeave在12月21日移出纳斯达克100",
+      "counter": "纳入或移出改变指数持仓需求，不能据此推断成交后方向",
+      "event_date": "2026-12-11",
+      "effective_date": "2026-12-21",
+      "verification_sources": [
+        "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+      ],
+      "status": "换股事实独立核实，社交解读未用于判断"
+    }
+  ],
+  "finews": {
+    "url": "https://finews.fyi/2026-12-11",
+    "market_session": "2026-12-11",
+    "updated_at": "2026-12-11T23:36:41Z",
+    "read_scope": "指数、波动率及热力图入口"
+  }
+}

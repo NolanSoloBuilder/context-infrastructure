@@ -1,0 +1,76 @@
+{
+  "cutoff": "2026-12-24T09:00:00+08:00",
+  "count": 7,
+  "expected": 7,
+  "failures": [],
+  "stale_histories": [],
+  "provider": "腾讯财经海外日线；各标的独立日期；单一提供方",
+  "alternate_verified": [
+    {
+      "symbol": "usKWEB.AM",
+      "asof": "2026-12-23",
+      "overlap": 999,
+      "close": 22.42,
+      "previous_close": 22.21,
+      "field": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usKWEB.AM,day,,,1000,qfq",
+      "original_source": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usKWEB.AM,day,2022-12-23,2026-12-23,1000,qfq",
+      "sha256": "acabbd33a858dafd2d0b20ff30576eb9e8daffa9c59ba7adcb8c10c4f66491e1"
+    },
+    {
+      "symbol": "usBABA.N",
+      "asof": "2026-12-23",
+      "overlap": 999,
+      "close": 85.12,
+      "previous_close": 84.65,
+      "field": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usBABA.N,day,,,1000,qfq",
+      "original_source": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usBABA.N,day,2022-12-23,2026-12-23,1000,qfq",
+      "sha256": "493b02b2abc6318133ac93307355bc68b739dcc119f5928ead87c2f99792e82f"
+    },
+    {
+      "symbol": "usPDD.OQ",
+      "asof": "2026-12-23",
+      "overlap": 1000,
+      "close": 89.88,
+      "previous_close": 89.33,
+      "field": "day",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usPDD.OQ,day,,,1000,qfq",
+      "original_source": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usPDD.OQ,day,2022-12-23,2026-12-23,1000,qfq",
+      "sha256": "d27c965a32f50045340c8db8190c33fc0693600b87ff86537442e6fa9c756bf2"
+    },
+    {
+      "symbol": "usJD.OQ",
+      "asof": "2026-12-23",
+      "overlap": 999,
+      "close": 26.96,
+      "previous_close": 26.85,
+      "field": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usJD.OQ,day,,,1000,qfq",
+      "original_source": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usJD.OQ,day,2022-12-23,2026-12-23,1000,qfq",
+      "sha256": "a111e1169d24253f9488ed0fb24f7e48f2aa24eff6d035516b2052a35e85f761"
+    },
+    {
+      "symbol": "usBIDU.OQ",
+      "asof": "2026-12-23",
+      "overlap": 999,
+      "close": 62.84,
+      "previous_close": 63.14,
+      "field": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usBIDU.OQ,day,,,1000,qfq",
+      "original_source": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usBIDU.OQ,day,2022-12-23,2026-12-23,1000,qfq",
+      "sha256": "b9c9c0663bf14b716ff74a579e00a99c4aaaba287268eec465359699fce61054"
+    },
+    {
+      "symbol": "usNTES.OQ",
+      "asof": "2026-12-23",
+      "overlap": 999,
+      "close": 110.7,
+      "previous_close": 108.58,
+      "field": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usNTES.OQ,day,,,1000,qfq",
+      "original_source": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usNTES.OQ,day,2022-12-23,2026-12-23,1000,qfq",
+      "sha256": "78e28cfbe1d66ce2982bbda11b0f7edcbd9ea591ab1e3c3af068f4de336d43f9"
+    }
+  ]
+}

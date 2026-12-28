@@ -1,0 +1,37 @@
+{
+  "asof": "2026-12-14",
+  "issue": "3035",
+  "published_at": "2026-12-14T21:54:00+08:00",
+  "article": "https://www.sina.cn/news/detail/5376145685225840.html",
+  "original_image": "https://wx2.sinaimg.cn/large/0063nN1zly1ik0qwyrxdyj30h41bytwh.jpg",
+  "sha256": "9e2a5fb254626452e8882857f83089e2b6fde7b6c60ed2ab8d2d9a36d75be59b",
+  "counts": {
+    "低估": 24,
+    "正常": 27,
+    "高估": 0
+  },
+  "classification_changes": [
+    {
+      "name": "中证红利",
+      "before": "低估",
+      "after": "正常"
+    }
+  ],
+  "scope": "12月14日换样后常规估值原图全部指数；十年期国债参考单列",
+  "image_asof": "2026-12-14",
+  "overall_star": 4.9,
+  "latest_visible_issue": 3035,
+  "source_url": "https://www.sina.cn/news/detail/5376145685225840.html",
+  "image_sha256": "9e2a5fb254626452e8882857f83089e2b6fde7b6c60ed2ab8d2d9a36d75be59b",
+  "body_archive_sha256": "c2ca7a16944f73a167d7d9923fdcd89ddcdd8c0ba9142b2d62ae295ac7286e45",
+  "previous_valid": {
+    "asof": "2026-12-11",
+    "issue": 3034,
+    "overall_star": 4.9
+  },
+  "carried_forward_valuation": false,
+  "report_date": "2026-12-15",
+  "cutoff": "2026-12-15T09:00:00+08:00",
+  "listing_url": "https://www.sina.cn/media/5546795997",
+  "new_issue_verified": true
+}

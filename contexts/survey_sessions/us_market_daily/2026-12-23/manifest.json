@@ -1,0 +1,294 @@
+{
+  "asof_session": "2026-12-22",
+  "generated_at_utc": "2026-12-23T01:11:59.293431+00:00",
+  "method": {
+    "prices": "Yahoo daily OHLC close; split-adjusted provider series, not dividend-reinvested total returns",
+    "drawdown": "100*(close / max(high in (date-364 calendar days,date]) - 1)",
+    "volume_baseline": "20 preceding sessions, excluding report session",
+    "screening_levels": "52-week intraday high * .85 / .75, cents rounded half-up; observation only"
+  },
+  "sources": [
+    {
+      "symbol": "^GSPC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "index_GSPC.json",
+      "sha256": "e415dbbff1e6f7d3ac27af227e484ee9622dda3e19f6672bf978ca549afb6fa2",
+      "file_saved_utc": "2026-12-23T01:11:48.329873+00:00",
+      "first_session": "2024-12-23",
+      "last_session": "2026-12-22",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "^IXIC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "index_IXIC.json",
+      "sha256": "6f2c33b02533add76dde9491066da81a6e306c5b463045bacad9fa056ab250e9",
+      "file_saved_utc": "2026-12-23T01:11:48.835471+00:00",
+      "first_session": "2024-12-23",
+      "last_session": "2026-12-22",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "^NDX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "index_NDX.json",
+      "sha256": "fb5090c38c962382b75e31c29c6e7e47259122e71862c1312caf2ccb5c2c4f94",
+      "file_saved_utc": "2026-12-23T01:11:49.286506+00:00",
+      "first_session": "2024-12-23",
+      "last_session": "2026-12-22",
+      "bars": 501,
+      "currency": "USD",
+      "splits": {}
+    },
+    {
+      "symbol": "^VIX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=2y&interval=1d&events=div%2Csplits",
+      "raw_file": "index_VIX.json",
+      "sha256": "993a31f8806d233cd59e915e1e25384227f8e47046316d0ef7d6116496607479",
+      "file_saved_utc": "2026-12-23T01:11:49.880985+00:00",
+      "first_session": "2024-12-23",
+      "last_session": "2026-12-22",
+      "bars": 504,
+      "currency": "USD",
+      "splits": {}
+    }
+  ],
+  "errors": [
+    {
+      "symbol": "BRK-B",
+      "error": "BRK-B: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "QQQM",
+      "error": "QQQM: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "VOO",
+      "error": "VOO: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SCHD",
+      "error": "SCHD: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "MAGS",
+      "error": "MAGS: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "VGT",
+      "error": "VGT: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SOXX",
+      "error": "SOXX: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SPMO",
+      "error": "SPMO: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "DRAM",
+      "error": "DRAM: incomplete history (182 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "IGV",
+      "error": "IGV: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XSW",
+      "error": "XSW: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "IHI",
+      "error": "IHI: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "BOTZ",
+      "error": "BOTZ: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SOXS",
+      "error": "SOXS: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "RRX",
+      "error": "RRX: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "CGNX",
+      "error": "CGNX: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "ATS",
+      "error": "ATS: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "GOOGL",
+      "error": "GOOGL: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "AMZN",
+      "error": "AMZN: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "ANT",
+      "error": "ANT: incomplete history (22 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "NVDA",
+      "error": "NVDA: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SKHY",
+      "error": "SKHY: incomplete history (115 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "INTC",
+      "error": "INTC: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SNDK",
+      "error": "SNDK: incomplete history (466 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "MRNA",
+      "error": "MRNA: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SOFI",
+      "error": "SOFI: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "NOW",
+      "error": "NOW: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "CRM",
+      "error": "CRM: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "PLTR",
+      "error": "PLTR: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "MSFT",
+      "error": "MSFT: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "GEHC",
+      "error": "GEHC: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "ISRG",
+      "error": "ISRG: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "ACN",
+      "error": "ACN: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "EPAM",
+      "error": "EPAM: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "GLOB",
+      "error": "GLOB: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "TEM",
+      "error": "TEM: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SPCX",
+      "error": "SPCX: incomplete history (133 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "BA",
+      "error": "BA: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "TSLA",
+      "error": "TSLA: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "AAPL",
+      "error": "AAPL: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "TTWO",
+      "error": "TTWO: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "GOOG",
+      "error": "GOOG: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLK",
+      "error": "XLK: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLC",
+      "error": "XLC: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLY",
+      "error": "XLY: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLP",
+      "error": "XLP: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLV",
+      "error": "XLV: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLF",
+      "error": "XLF: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLI",
+      "error": "XLI: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLE",
+      "error": "XLE: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLU",
+      "error": "XLU: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLB",
+      "error": "XLB: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "XLRE",
+      "error": "XLRE: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SMH",
+      "error": "SMH: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "SGOV",
+      "error": "SGOV: incomplete history (500 bars, latest 2026-12-21 00:00:00)"
+    },
+    {
+      "symbol": "KORU",
+      "error": "Command '['curl', '--silent', '--show-error', '--location', '--fail', '--max-time', '35', '--retry', '1', '-A', 'Mozilla/5.0', 'https://query1.finance.yahoo.com/v8/finance/chart/KORU?range=2y&interval=1d&events=div%2Csplits']' returned non-zero exit status 28."
+    },
+    {
+      "symbol": "SOXL",
+      "error": "Command '['curl', '--silent', '--show-error', '--location', '--fail', '--max-time', '35', '--retry', '1', '-A', 'Mozilla/5.0', 'https://query1.finance.yahoo.com/v8/finance/chart/SOXL?range=2y&interval=1d&events=div%2Csplits']' returned non-zero exit status 28."
+    },
+    {
+      "symbol": "AIQ",
+      "error": "Command '['curl', '--silent', '--show-error', '--location', '--fail', '--max-time', '35', '--retry', '1', '-A', 'Mozilla/5.0', 'https://query1.finance.yahoo.com/v8/finance/chart/AIQ?range=2y&interval=1d&events=div%2Csplits']' returned non-zero exit status 28."
+    }
+  ]
+}

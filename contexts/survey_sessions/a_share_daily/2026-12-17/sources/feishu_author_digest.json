@@ -1,0 +1,29 @@
+{
+  "window_start": "2026-12-16T09:00:00+08:00",
+  "window_end": "2026-12-17T09:00:00+08:00",
+  "message_count": 10,
+  "complete_api_window": true,
+  "candidate_count": 8,
+  "reviewed": [
+    {
+      "message_id": "om_x100b7d1e5d3b44a0dc07e824976ac31",
+      "kind": "回答",
+      "source_time": "2026-12-16 22:32+08:00",
+      "sync_create_time": "1797431615694",
+      "sync_update_time": "1797431615694",
+      "content_sha256": "a07e3752727eebc2f5fcf7acc4be50cdc332b530e051fefe4c918ea3b038f9b6",
+      "summary": "12月16日22:32，作者建议同时测算提前买入时的压力情景浮亏和晚买时的踏空风险，指出假设的低点未必出现。答复没有披露实盘仓位。"
+    },
+    {
+      "message_id": "om_x100b7d158f2bb0a0dfb218b5a8112a3",
+      "kind": "回答",
+      "source_time": "2026-12-16 13:05+08:00",
+      "sync_create_time": "1797397534655",
+      "sync_update_time": "1797397534655",
+      "content_sha256": "1d80f29253497502f7b728e71ba25d42df3d92de12c5231596099469ef255b16",
+      "summary": "12月16日13:05，作者表示反弹后的判断将随新数据和事件调整，本次答复未给出科创50或沪深300的建仓价。"
+    }
+  ],
+  "provenance": "群同步作者观点",
+  "coverage_warning": "仅纳入与风险、科技方向计划相关的作者答复。原星球全文及作者仓位未核实。"
+}

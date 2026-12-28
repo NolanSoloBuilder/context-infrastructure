@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-24T09:07:39.244743+08:00",
+  "checks": [
+    {
+      "host": "ashare.forgepane.com",
+      "homepage": "200 0 172.67.218.212",
+      "metadata": "200 0 172.67.218.212",
+      "report_date": "2026-12-24",
+      "revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422",
+      "raw_response_sha256": "0ccda1c99c4d3f948e63e28eccb470c8cce2539a2449261cfe683881cbf76e09",
+      "report_sha256": "f149dc4e286d8b6f84ff0ec15516ff98347c81cf636771ee14987df329ae4762",
+      "edge_script_paths": [
+        "/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+        "/cdn-cgi/challenge-platform/scripts/precursor/main.js"
+      ]
+    },
+    {
+      "host": "a-share.forgepane.com",
+      "homepage": "200 0 104.21.53.208",
+      "metadata": "200 0 172.67.218.212",
+      "report_date": "2026-12-24",
+      "revision": "9e306f97401c8ae56566f7e5d1c9de4319dc8faadc0c9e159cbdbc84e8ede422",
+      "raw_response_sha256": "4b8c12dff8080cf51b3d020be7a6b6bd2ca96d2f2fc326019f38f6c36e363c76",
+      "report_sha256": "f149dc4e286d8b6f84ff0ec15516ff98347c81cf636771ee14987df329ae4762",
+      "edge_script_paths": [
+        "/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+        "/cdn-cgi/challenge-platform/scripts/precursor/main.js"
+      ]
+    }
+  ]
+}

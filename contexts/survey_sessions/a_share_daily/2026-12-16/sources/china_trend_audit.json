@@ -1,0 +1,64 @@
+{
+  "cutoff": "2026-12-16T09:00:00+08:00",
+  "count": 7,
+  "expected": 7,
+  "failures": [],
+  "stale_histories": {},
+  "provider": "腾讯财经海外日线；各标的独立日期；单一提供方",
+  "alternative_endpoint_results": [
+    {
+      "symbol": "usBABA.N",
+      "asof": "2026-12-15",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usBABA.N,day,,,1000,qfq",
+      "previous_close": 85.35,
+      "close": 82.9
+    },
+    {
+      "symbol": "usBIDU.OQ",
+      "asof": "2026-12-15",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usBIDU.OQ,day,,,1000,qfq",
+      "previous_close": 64.01,
+      "close": 62.31
+    },
+    {
+      "symbol": "usJD.OQ",
+      "asof": "2026-12-15",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usJD.OQ,day,,,1000,qfq",
+      "previous_close": 26.8,
+      "close": 26.55
+    },
+    {
+      "symbol": "usKWEB.AM",
+      "asof": "2026-12-15",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usKWEB.AM,day,,,1000,qfq",
+      "previous_close": 22.01,
+      "close": 21.73
+    },
+    {
+      "symbol": "usNTES.OQ",
+      "asof": "2026-12-15",
+      "overlap": 999,
+      "basis": "qfqday",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usNTES.OQ,day,,,1000,qfq",
+      "previous_close": 108.59,
+      "close": 108.61
+    },
+    {
+      "symbol": "usPDD.OQ",
+      "asof": "2026-12-15",
+      "overlap": 1000,
+      "basis": "day",
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/usfqkline/get?param=usPDD.OQ,day,,,1000,qfq",
+      "previous_close": 86.08,
+      "close": 87.45
+    }
+  ]
+}

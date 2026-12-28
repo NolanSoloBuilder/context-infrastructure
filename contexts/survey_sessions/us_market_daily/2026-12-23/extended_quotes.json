@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+  "captured_at_beijing": "2026-12-23T15:51:31.885515+08:00",
+  "regular_asof_session": "2026-12-22",
+  "observations": [
+    {
+      "symbol": "VOO",
+      "label": "VOO",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/VOO?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "Command '['curl', '--silent', '--show-error', '--location', '--fail', '--max-time', '30', '-A', 'Mozilla/5.0', 'https://query1.finance.yahoo.com/v8/finance/chart/VOO?range=5d&interval=1m&includePrePost=true']' returned non-zero exit status 28."
+    },
+    {
+      "symbol": "QQQM",
+      "label": "QQQM",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQM?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "Command '['curl', '--silent', '--show-error', '--location', '--fail', '--max-time', '30', '-A', 'Mozilla/5.0', 'https://query1.finance.yahoo.com/v8/finance/chart/QQQM?range=5d&interval=1m&includePrePost=true']' returned non-zero exit status 28."
+    },
+    {
+      "symbol": "SCHD",
+      "label": "SCHD",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SCHD?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "Command '['curl', '--silent', '--show-error', '--location', '--fail', '--max-time', '30', '-A', 'Mozilla/5.0', 'https://query1.finance.yahoo.com/v8/finance/chart/SCHD?range=5d&interval=1m&includePrePost=true']' returned non-zero exit status 28."
+    },
+    {
+      "symbol": "SPMO",
+      "label": "SPMO",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPMO?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SPMO_daily.csv'"
+    },
+    {
+      "symbol": "MAGS",
+      "label": "MAGS",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MAGS?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/MAGS_daily.csv'"
+    },
+    {
+      "symbol": "SMH",
+      "label": "SMH",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SMH?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SMH_daily.csv'"
+    },
+    {
+      "symbol": "VGT",
+      "label": "VGT",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/VGT?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/VGT_daily.csv'"
+    },
+    {
+      "symbol": "SOXX",
+      "label": "SOXX",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SOXX_daily.csv'"
+    },
+    {
+      "symbol": "DRAM",
+      "label": "DRAM",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DRAM?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/DRAM_daily.csv'"
+    },
+    {
+      "symbol": "SGOV",
+      "label": "SGOV",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SGOV?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SGOV_daily.csv'"
+    },
+    {
+      "symbol": "IGV",
+      "label": "IGV",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/IGV?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/IGV_daily.csv'"
+    },
+    {
+      "symbol": "XSW",
+      "label": "XSW",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XSW?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/XSW_daily.csv'"
+    },
+    {
+      "symbol": "IHI",
+      "label": "IHI",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/IHI?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/IHI_daily.csv'"
+    },
+    {
+      "symbol": "BOTZ",
+      "label": "BOTZ",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BOTZ?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/BOTZ_daily.csv'"
+    },
+    {
+      "symbol": "AIQ",
+      "label": "AIQ",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/AIQ_daily.csv'"
+    },
+    {
+      "symbol": "KORU",
+      "label": "KORU",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KORU?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/KORU_daily.csv'"
+    },
+    {
+      "symbol": "SOXL",
+      "label": "SOXL",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXL?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SOXL_daily.csv'"
+    },
+    {
+      "symbol": "SOXS",
+      "label": "SOXS",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXS?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SOXS_daily.csv'"
+    },
+    {
+      "symbol": "RRX",
+      "label": "RRX",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RRX?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/RRX_daily.csv'"
+    },
+    {
+      "symbol": "CGNX",
+      "label": "CGNX",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CGNX?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/CGNX_daily.csv'"
+    },
+    {
+      "symbol": "ATS",
+      "label": "ATS",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ATS?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/ATS_daily.csv'"
+    },
+    {
+      "symbol": "GOOGL",
+      "label": "GOOGL",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/GOOGL_daily.csv'"
+    },
+    {
+      "symbol": "AMZN",
+      "label": "AMZN",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/AMZN_daily.csv'"
+    },
+    {
+      "symbol": "ANT",
+      "label": "ANT",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ANT?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/ANT_daily.csv'"
+    },
+    {
+      "symbol": "NVDA",
+      "label": "NVDA",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/NVDA_daily.csv'"
+    },
+    {
+      "symbol": "SKHY",
+      "label": "SKHY",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SKHY?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SKHY_daily.csv'"
+    },
+    {
+      "symbol": "INTC",
+      "label": "INTC",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/INTC_daily.csv'"
+    },
+    {
+      "symbol": "SNDK",
+      "label": "SNDK",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SNDK?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SNDK_daily.csv'"
+    },
+    {
+      "symbol": "MRNA",
+      "label": "MRNA",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MRNA?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/MRNA_daily.csv'"
+    },
+    {
+      "symbol": "SOFI",
+      "label": "SOFI",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SOFI?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SOFI_daily.csv'"
+    },
+    {
+      "symbol": "BRK-B",
+      "label": "BRK.B",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/BRK-B_daily.csv'"
+    },
+    {
+      "symbol": "NOW",
+      "label": "NOW",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/NOW_daily.csv'"
+    },
+    {
+      "symbol": "CRM",
+      "label": "CRM",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CRM?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/CRM_daily.csv'"
+    },
+    {
+      "symbol": "PLTR",
+      "label": "PLTR",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/PLTR_daily.csv'"
+    },
+    {
+      "symbol": "MSFT",
+      "label": "MSFT",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/MSFT_daily.csv'"
+    },
+    {
+      "symbol": "GEHC",
+      "label": "GEHC",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GEHC?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/GEHC_daily.csv'"
+    },
+    {
+      "symbol": "ISRG",
+      "label": "ISRG",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ISRG?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/ISRG_daily.csv'"
+    },
+    {
+      "symbol": "ACN",
+      "label": "ACN",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ACN?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/ACN_daily.csv'"
+    },
+    {
+      "symbol": "EPAM",
+      "label": "EPAM",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/EPAM?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/EPAM_daily.csv'"
+    },
+    {
+      "symbol": "GLOB",
+      "label": "GLOB",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLOB?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/GLOB_daily.csv'"
+    },
+    {
+      "symbol": "TEM",
+      "label": "TEM",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TEM?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/TEM_daily.csv'"
+    },
+    {
+      "symbol": "SPCX",
+      "label": "SPCX",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPCX?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/SPCX_daily.csv'"
+    },
+    {
+      "symbol": "BA",
+      "label": "BA",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BA?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/BA_daily.csv'"
+    },
+    {
+      "symbol": "TSLA",
+      "label": "TSLA",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/TSLA_daily.csv'"
+    },
+    {
+      "symbol": "AAPL",
+      "label": "AAPL",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/AAPL_daily.csv'"
+    },
+    {
+      "symbol": "TTWO",
+      "label": "TTWO",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TTWO?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/TTWO_daily.csv'"
+    },
+    {
+      "symbol": "GOOG",
+      "label": "GOOG",
+      "currency": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOG?range=5d&interval=1m&includePrePost=true",
+      "captured_at_utc": "2026-12-23T07:51:31.885515+00:00",
+      "status": "failed",
+      "error": "[Errno 2] No such file or directory: 'contexts/survey_sessions/us_market_daily/2026-12-23/GOOG_daily.csv'"
+    }
+  ],
+  "method": {
+    "regular": "Saved daily OHLC close, unchanged",
+    "extended": "Latest positive 1-minute bar close within provider pre/post windows; zero/missing volume does not establish a new trade and must be disclosed",
+    "returns": "pre vs preceding regular close; post vs same-day regular close; do not add percentages",
+    "alerts": "Extended prices do not update the regular-close four-symbol alert state",
+    "scope": "No overnight 20:00-04:00 quotes; pre/post data are venue/provider snapshots, not guaranteed consolidated executable quotes"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "asof": "2026-12-18",
+  "issue": "3039",
+  "article": "https://www.sina.cn/news/detail/5377594854741164.html",
+  "original_image": "https://wx3.sinaimg.cn/large/0063nN1zly1ik5dcluc4kj30h21cutxs.jpg",
+  "counts": {
+    "低估": 23,
+    "正常": 28,
+    "高估": 0
+  },
+  "classification_changes": [
+    {
+      "name": "创业板",
+      "before": "正常",
+      "after": "低估"
+    },
+    {
+      "name": "纳斯达克100",
+      "before": "低估",
+      "after": "正常"
+    }
+  ],
+  "scope": "2026年12月18日常规估值原图全部指数；十年期国债参考单列。",
+  "image_asof": "2026-12-18",
+  "overall_star": 4.99,
+  "intraday_author_star": 5.0,
+  "latest_visible_issue": 3039,
+  "source_url": "https://www.sina.cn/news/detail/5377594854741164.html",
+  "image_sha256": "9a42df69952277aee212deffc831dcb4e4361010fe3804640e211752056958ea",
+  "body_archive_sha256": "d17c6532488570a7303ee3da831ea1f9368f564c6afd33ddc87f83ab56ead3f4",
+  "previous_valid": {
+    "asof": "2026-12-17",
+    "issue": 3038,
+    "overall_star": 4.9
+  },
+  "carried_forward_valuation": false,
+  "listing_url": "https://www.sina.cn/media/5546795997",
+  "published_at": "2026-12-18T21:53:00+08:00",
+  "report_date": "2026-12-19",
+  "cutoff": "2026-12-19T09:00:00+08:00",
+  "new_issue_verified": true
+}

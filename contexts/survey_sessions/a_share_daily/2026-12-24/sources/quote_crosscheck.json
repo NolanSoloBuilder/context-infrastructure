@@ -1,0 +1,125 @@
+{
+  "asof": "2026-12-23",
+  "indexes": {
+    "000001": {
+      "close": 3578.63,
+      "daily_pct": -0.678034781546788,
+      "tencent_spot_timestamp": "20261223161427",
+      "tencent_spot_close": 3578.63,
+      "finews": {
+        "symbol": "000001.SH",
+        "name": "上证指数",
+        "value": 3578.63,
+        "change": -24.43,
+        "changePercent": -0.68,
+        "turnover": 591529821012
+      }
+    },
+    "000016": {
+      "close": 2764.63,
+      "daily_pct": -0.019890206062522786,
+      "tencent_spot_timestamp": "20261223161427",
+      "tencent_spot_close": 2764.63,
+      "finews": null,
+      "independent_price_url": "https://summary.jrj.com.cn/stock/sh/000016",
+      "independent_close": 2764.63,
+      "independent_daily_pct": -0.02
+    },
+    "000300": {
+      "close": 3929.45,
+      "daily_pct": -0.6849401625153351,
+      "tencent_spot_timestamp": "20261223161409",
+      "tencent_spot_close": 3929.45,
+      "finews": {
+        "symbol": "000300.SH",
+        "name": "沪深 300",
+        "value": 3929.45,
+        "change": -27.1,
+        "changePercent": -0.68,
+        "turnover": 366023439518
+      }
+    },
+    "000688": {
+      "close": 1246.21,
+      "daily_pct": -2.666458390283899,
+      "tencent_spot_timestamp": "20261223161409",
+      "tencent_spot_close": 1246.21,
+      "finews": {
+        "symbol": "000688.SH",
+        "name": "科创 50",
+        "value": 1246.21,
+        "change": -34.14,
+        "changePercent": -2.67,
+        "turnover": 79080744895
+      }
+    }
+  },
+  "etfs": {
+    "510050": {
+      "close": 2.838,
+      "daily_pct": -0.07042253521125641,
+      "tencent_spot_timestamp": "20261223161454",
+      "tencent_spot_close": 2.838,
+      "finews": null,
+      "independent_price_url": "https://summary.jrj.com.cn/stock/sh/510050",
+      "independent_close": 2.838,
+      "independent_daily_pct": -0.07,
+      "nav": 2.8402,
+      "prior_nav": 2.8408,
+      "nav_daily_pct": -0.021,
+      "market_premium_pct": -0.07745933384971648,
+      "nav_source": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510050",
+      "nav_crosscheck": "https://q.fund.sohu.com/510050/index.shtml?code=510050",
+      "jrj_quote_page_nav": 2.8395
+    },
+    "510300": {
+      "close": 4.003,
+      "daily_pct": -0.7192460317460347,
+      "tencent_spot_timestamp": "20261223161456",
+      "tencent_spot_close": 4.003,
+      "finews": {
+        "symbol": "510300.SH",
+        "name": "沪深 300 ETF",
+        "value": 4.003,
+        "change": -0.029,
+        "changePercent": -0.72,
+        "turnover": 5832405519
+      },
+      "independent_price_url": "https://summary.jrj.com.cn/stock/sh/510300",
+      "independent_close": 4.003,
+      "independent_daily_pct": -0.72,
+      "nav": 4.0072,
+      "prior_nav": 4.0348,
+      "nav_daily_pct": -0.684,
+      "market_premium_pct": -0.10481133958873956,
+      "nav_source": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_crosscheck": "https://q.fund.sohu.com/510300/index.shtml?code=510300",
+      "jrj_quote_page_nav": 4.0066
+    },
+    "588000": {
+      "close": 1.317,
+      "daily_pct": -2.6607538802660757,
+      "tencent_spot_timestamp": "20261223161458",
+      "tencent_spot_close": 1.317,
+      "finews": {
+        "symbol": "588000.SH",
+        "name": "科创 50 ETF",
+        "value": 1.317,
+        "change": -0.036,
+        "changePercent": -2.66,
+        "turnover": 8020757564
+      },
+      "independent_price_url": "https://summary.jrj.com.cn/stock/sh/588000",
+      "independent_close": 1.317,
+      "independent_daily_pct": -2.66,
+      "nav": 1.3197,
+      "prior_nav": 1.3554,
+      "nav_daily_pct": -2.634,
+      "market_premium_pct": -0.2045919527165374,
+      "nav_source": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=588000",
+      "nav_crosscheck": "https://q.fund.sohu.com/588000/index.shtml?code=588000",
+      "jrj_quote_page_nav": 1.3235
+    }
+  },
+  "note": "ETF收盘折溢价用新浪历史单位净值与搜狐同日单位净值交叉核验。金融界行情页的净值字段与两者不同，未用于折溢价。"
+}
